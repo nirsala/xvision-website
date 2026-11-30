@@ -12,7 +12,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#1A1A1A;--bg2:#222;--card:#2C2C2C;
-  --white:#FFFFFF;--muted:rgba(255,255,255,0.5);
+  --white:#FFFFFF;--muted:rgba(255,255,255,0.6);
   --blue:#0099FF;--line:rgba(255,255,255,0.08);
 }
 html{scroll-behavior:smooth}
@@ -132,7 +132,7 @@ nav[role="navigation"] .nav-logo{display:flex!important;align-items:center!impor
 nav[role="navigation"] .nav-logo img{height:52px!important;width:auto!important;object-fit:contain!important;display:block!important}
 .nav-logo-icon,.nav-logo-text,.nav-logo-sub{display:none!important}
 nav[role="navigation"] ul{display:flex!important;gap:2px!important;list-style:none!important;align-items:center!important;flex-wrap:nowrap!important}
-nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,.5)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
+nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,0.6)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
 nav[role="navigation"] ul a:hover,nav[role="navigation"] ul a.active{color:#fff!important;background:rgba(255,255,255,.05)!important}
 .nav-dds{color:#d71d43!important;border:1px solid rgba(215,29,67,.35)!important;border-radius:12px!important;padding:3px 10px!important;font-size:11px!important;background:transparent!important}
 .nav-dds:hover{color:#d71d43!important;background:rgba(215,29,67,.08)!important}
@@ -182,7 +182,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 
   <div class="page-tag">נגישות</div>
   <h1>הצהרת נגישות</h1>
-  <p class="last-updated">עדכון אחרון: 29.11.2026</p>
+  <p class="last-updated">עדכון אחרון: 30.11.2026</p>
 
   <h2>מחויבות לנגישות</h2>
   <p>
@@ -204,7 +204,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
     <li>שפה וכיוון מוגדרים — <code lang="en">lang="he"</code> ו-<code lang="en">dir="rtl"</code> לקוראי מסך ולגלישה מימין לשמאל</li>
     <li>ניווט מקלדת — האלמנטים הפעילים נגישים דרך מקלדת, עם מחוון מיקוד (focus) גלוי</li>
     <li>טקסט חלופי — לתמונות משמעותיות יש תיאור <code lang="en">alt</code>; תמונות דקורטיביות מסומנות כך שקוראי מסך מדלגים עליהן</li>
-    <li>ניגודיות — בדף הבית הותאמו צבעי הטקסט המשני והטקסט האדום הקטן ליחס ניגודיות של 4.5:1 לפחות (רמה AA)</li>
+    <li>ניגודיות — בכל דפי האתר הותאמו צבעי הטקסט המשני, הטקסט האדום הקטן והקישורים ליחס ניגודיות של 4.5:1 לפחות (רמה AA); נבדק בכלי axe-core בכל 193 הדפים שבמפת האתר</li>
     <li>טופס יצירת הקשר בדף הבית — לכל שדה תווית (<code lang="en">label</code>) המקושרת לשדה, כך שקורא מסך מקריא את שם השדה</li>
     <li>ARIA landmarks — <code lang="en">nav</code>, <code lang="en">main</code>, <code lang="en">footer</code> מוגדרים</li>
     <li>כותרות בהיררכיה (H1, H2, H3)</li>
@@ -217,7 +217,8 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
     <li>תפריט הנגישות הצף קיים בדף הבית ובחלק מהדפים, ועדיין לא בכל דפי האתר</li>
     <li>האנימציות בדף הבית אינן נעצרות אוטומטית לפי הגדרת "הפחתת תנועה" של המכשיר; אפשר לעצור אותן מתפריט הנגישות</li>
     <li>תיאורי ה-alt בגלריית הפרויקטים בדף הבית כלליים (סוג המסך) ואינם מפרטים את תוכן כל תמונה</li>
-    <li>תיקוני הניגודיות והתוויות מ-29.11.2026 בוצעו בדף הבית; שאר דפי האתר טרם עברו בדיקה ידנית מלאה ברמה AA</li>
+    <li>הספרות 01–04 בשלבי העבודה בדף הבית הן אלמנט עיצובי בלבד, בניגודיות נמוכה בכוונה, ומסומנות כך שקוראי מסך מדלגים עליהן; המידע עצמו מופיע בכותרת ובטקסט של כל שלב</li>
+    <li>בדיקת הניגודיות מ-30.11.2026 נעשתה בכלי אוטומטי; תוויות הטופס תוקנו בדף הבית בלבד, ושאר דפי האתר טרם עברו בדיקה ידנית מלאה ברמה AA (קורא מסך, מקלדת)</li>
   </ul>
 
   <h2>רכז הנגישות</h2>

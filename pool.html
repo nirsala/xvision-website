@@ -104,7 +104,7 @@
 :root{
   --bg:#1A1A1A;--bg2:#222222;--bg3:#2C2C2C;--card:#2a2a2a;
   --line:rgba(255,255,255,0.07);--white:#FFFFFF;
-  --muted:rgba(255,255,255,0.42);--blue:  #d71d43;--blue2: #e8234f;
+  --muted:rgba(255,255,255,0.6);--blue:  #d71d43;--blue2: #e8234f;
 }
 html{scroll-behavior:smooth}
 body{font-family:'Heebo','Inter',sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden;direction:rtl}
@@ -278,7 +278,7 @@ nav[role="navigation"] .nav-logo{display:flex!important;align-items:center!impor
 nav[role="navigation"] .nav-logo img{height:52px!important;width:auto!important;object-fit:contain!important;display:block!important}
 .nav-logo-icon,.nav-logo-text,.nav-logo-sub{display:none!important}
 nav[role="navigation"] ul{display:flex!important;gap:2px!important;list-style:none!important;align-items:center!important;flex-wrap:nowrap!important}
-nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,.5)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
+nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,0.6)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
 nav[role="navigation"] ul a:hover,nav[role="navigation"] ul a.active{color:#fff!important;background:rgba(255,255,255,.05)!important}
 .nav-dds{color:#d71d43!important;border:1px solid rgba(215,29,67,.35)!important;border-radius:12px!important;padding:3px 10px!important;font-size:11px!important;background:transparent!important}
 .nav-dds:hover{color:#d71d43!important;background:rgba(215,29,67,.08)!important}
@@ -298,11 +298,12 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 .faq-item{border:1px solid rgba(255,255,255,.1);border-radius:10px;margin-bottom:12px;overflow:hidden;background:rgba(255,255,255,.03)}
 .faq-item summary{padding:18px 22px;font-size:.95rem;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:#fff}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,.4);transition:transform .2s;flex-shrink:0;margin-right:12px}
+.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,0.6);transition:transform .2s;flex-shrink:0;margin-right:12px}
 .faq-item[open] summary::after{transform:rotate(45deg)}
 .faq-item .faq-answer{padding:0 22px 18px;font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.7}
 </style>
 <style id="pcms-nav-css">.nav-pcms{position:relative}.nav-pcms>.nav-sub{display:none!important;position:absolute!important;top:100%!important;right:0!important;margin:0!important;padding:10px!important;min-width:420px!important;background:rgba(26,26,26,.98)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:10px!important;box-shadow:0 12px 32px rgba(0,0,0,.45)!important;list-style:none!important;z-index:1000!important;grid-template-columns:1fr 1fr!important;gap:2px 8px!important}.nav-pcms:hover>.nav-sub,.nav-pcms:focus-within>.nav-sub{display:grid!important}.nav-pcms>.nav-sub a{display:block!important;font-size:12.5px!important;color:rgba(255,255,255,.72)!important;padding:7px 10px!important;border:0!important;white-space:nowrap!important}.nav-pcms>.nav-sub a:hover{color:#fff!important;background:rgba(215,29,67,.12)!important}</style>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11): טקסט קטן באדום המותג → #ff6680; טקסט משני → .72 */#gallery > .section-title.reveal > .section-label,.features-inner > .section-title.reveal > .section-label,.intro-text > .section-label,.process-inner > .section-title.reveal > .section-label,.size-card.reveal:nth-child(4) > .size-num,.sizes-inner > .section-title.reveal > .section-label,.specs-inner > .section-title.reveal > .section-label,.stat-item.reveal:nth-child(1) > .stat-num,.stat-item.reveal:nth-child(2) > .stat-num,.stat-item.reveal:nth-child(3) > .stat-num,.stat-item.reveal:nth-child(4) > .stat-num{color:#ff6680!important}</style>
 </head>
 <body>
 

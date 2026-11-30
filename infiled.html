@@ -95,7 +95,7 @@
   ]
 }</script>
 <style>
-:root{--bg:#1A1A1A;--bg2:#222222;--bg3:#2C2C2C;--card:#303030;--line:rgba(255,255,255,0.07);--white:#FFFFFF;--muted:rgba(255,255,255,0.42);--red:#d71d43}
+:root{--bg:#1A1A1A;--bg2:#222222;--bg3:#2C2C2C;--card:#303030;--line:rgba(255,255,255,0.07);--white:#FFFFFF;--muted:rgba(255,255,255,0.6);--red:#d71d43}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Heebo','Inter',sans-serif;background:var(--bg);color:var(--white);direction:rtl;line-height:1.6}
 a{color:inherit;text-decoration:none}
@@ -155,10 +155,11 @@ footer{background:#111;padding:40px 56px;color:var(--muted);font-size:13px;text-
 .faq-item{border:1px solid rgba(255,255,255,.1);border-radius:10px;margin-bottom:12px;overflow:hidden;background:rgba(255,255,255,.03)}
 .faq-item summary{padding:18px 22px;font-size:.95rem;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:#fff}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,.4);transition:transform .2s;flex-shrink:0;margin-right:12px}
+.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,0.6);transition:transform .2s;flex-shrink:0;margin-right:12px}
 .faq-item[open] summary::after{transform:rotate(45deg)}
 .faq-item .faq-answer{padding:0 22px 18px;font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.7}
 </style>
+<style id="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11): טקסט קטן באדום המותג → #ff6680; טקסט משני → .72 */.cta-section > .kicker,.hero-brand > .kicker,.model-card:nth-child(1) > .model-type,.model-card:nth-child(2) > .model-type,.model-card:nth-child(3) > .model-type,.model-card:nth-child(4) > .model-type,.section:nth-child(2) > .section-inner > .kicker,.section:nth-child(3) > .section-inner > .kicker,.section:nth-child(4) > .section-inner > .kicker,.section:nth-child(5) > .section-inner > .kicker,.section:nth-child(6) > .section-inner > .kicker,.sub-desc:nth-child(5) > a[href$="שלטים-דיגיטליים.html"],.sub-desc:nth-child(7) > a[href$="שלטים-דיגיטליים.html"],a[href$="xvision.co.il"],a[href$="מחירי-מסכי-led.html"],a[href$="מסכי-לד-לעסקים.html"],a[href$="מסכי-פרסום-לעסקים.html"],a[href$="שילוט-דיגיטלי-לעסקים.html"],a[href$="שלט-חוצות-דיגיטלי.html"],td:nth-child(4) > a{color:#ff6680!important}</style>
 </head>
 <body>
 <nav>

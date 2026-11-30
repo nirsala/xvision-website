@@ -31,16 +31,16 @@ nav{position:fixed;top:0;right:0;left:0;z-index:300;display:flex;align-items:cen
 .nav-logo-icon{width:32px;height:32px;background:#d71d43;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .nav-logo-icon svg{width:18px;height:18px;fill:#fff}
 .nav-logo-text{font-size:15px;font-weight:900;letter-spacing:2px;color:#fff}
-.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,.4);letter-spacing:1.5px;margin-right:2px}
+.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,0.6);letter-spacing:1.5px;margin-right:2px}
 nav ul{display:flex;gap:28px;list-style:none}
-nav ul a{font-size:12px;color:rgba(255,255,255,.45);letter-spacing:.5px;font-weight:500;transition:color .2s;padding-bottom:3px}
+nav ul a{font-size:12px;color:rgba(255,255,255,0.6);letter-spacing:.5px;font-weight:500;transition:color .2s;padding-bottom:3px}
 nav ul a:hover{color:#fff}
 .nav-right{display:flex;align-items:center;gap:16px}
 .nav-phone{font-size:13px;font-weight:700;color:rgba(255,255,255,.6);direction:ltr}
 .nav-cta{padding:10px 22px;border-radius:5px;background:#d71d43;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;transition:box-shadow .2s}
 .nav-cta:hover{box-shadow:0 0 18px rgba(215,29,67,.55)}
-.breadcrumb{max-width:860px;margin:32px auto 0;padding:0 24px;font-size:13px;color:rgba(255,255,255,.35)}
-.breadcrumb a{color:rgba(255,255,255,.35);transition:color .2s}
+.breadcrumb{max-width:860px;margin:32px auto 0;padding:0 24px;font-size:13px;color:rgba(255,255,255,0.6)}
+.breadcrumb a{color:rgba(255,255,255,0.6);transition:color .2s}
 .breadcrumb a:hover{color:#fff}
 .breadcrumb span{margin:0 6px}
 article{max-width:860px;margin:28px auto 100px;padding:0 24px}
@@ -54,7 +54,7 @@ article strong{color:#fff}
 article em{color:#d71d43;font-style:normal;font-weight:700}
 article a{color:#d71d43}
 article a:hover{text-decoration:underline}
-.article-meta{font-size:13px;color:rgba(255,255,255,.35);margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.article-meta{font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .article-meta-tag{background:rgba(215,29,67,.15);color:#d71d43;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px}
 .rec-box{background:rgba(215,29,67,.08);border:1px solid rgba(215,29,67,.3);border-radius:12px;padding:24px 28px;margin:28px 0}
 .rec-box h3{color:#d71d43;margin-top:0}
@@ -62,9 +62,9 @@ article a:hover{text-decoration:underline}
 .stat-box{background:rgba(255,255,255,.04);border-right:3px solid #d71d43;border-radius:8px;padding:20px 24px;margin:28px 0}
 .stat-box .stat-num{font-size:2rem;font-weight:900;color:#d71d43;line-height:1}
 .stat-box .stat-quote{font-style:italic;color:rgba(255,255,255,.85);margin:10px 0}
-.stat-box .stat-src{font-size:12px;color:rgba(255,255,255,.4)}
+.stat-box .stat-src{font-size:12px;color:rgba(255,255,255,0.6)}
 .comparison-table{width:100%;border-collapse:collapse;margin:20px 0}
-.comparison-table th{background:rgba(255,255,255,.06);padding:12px 16px;text-align:right;font-size:13px;font-weight:700;color:rgba(255,255,255,.5);border-bottom:1px solid rgba(255,255,255,.08)}
+.comparison-table th{background:rgba(255,255,255,.06);padding:12px 16px;text-align:right;font-size:13px;font-weight:700;color:rgba(255,255,255,0.6);border-bottom:1px solid rgba(255,255,255,.08)}
 .comparison-table td{padding:12px 16px;font-size:14px;color:rgba(255,255,255,.75);border-bottom:1px solid rgba(255,255,255,.05)}
 .comparison-table tr.highlight td{background:rgba(215,29,67,.06);color:#fff}
 .comparison-table td:first-child{font-weight:700;color:#fff}
@@ -76,6 +76,7 @@ article a:hover{text-decoration:underline}
   <script src="/analytics.js" defer></script>
   <link rel="alternate" hreflang="he" href="https://xvision.co.il/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html"/>
   <link rel="alternate" hreflang="x-default" href="https://xvision.co.il/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html"/>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד */.article-meta-tag:nth-child(1),.article-meta-tag:nth-child(2),a[href$="cms.html"],a[href$="מחירי-מסכי-led.html"],a[href$="מסכי-פרסום-לעסקים.html"],a[href$="שלטים-דיגיטליים.html"],p:nth-child(16) > a,p:nth-child(19) > a[href$="מסכי-לד-לעסקים.html"],p:nth-child(26) > a:nth-child(1),p:nth-child(26) > a[href$="מסכי-לד-לעסקים.html"],p:nth-child(7) > a{color:#ff6680!important}</style>
 </head>
 <body>
 <nav>
@@ -181,7 +182,7 @@ article a:hover{text-decoration:underline}
     <h2>רוצים מסכי LED לקליניקה שלכם?</h2>
     <p>מסכי LED וניהול תורים לקליניקות, מרפאות ומרכזים רפואיים בכל הארץ.<br/>פעילות מאז 2007, מעל 1,000 מסכים מותקנים, תמיכה 24/7, מענה לקריאת שירות תוך 48 שעות.</p>
     <a href="https://xvision.co.il/#contact" class="cta-btn">קבלו הצעת מחיר ← </a>
-    <p style="margin-top:12px;font-size:13px;color:rgba(255,255,255,.4)">או התקשרו ישירות: *9555 | info@pixel-led.co.il</p>
+    <p style="margin-top:12px;font-size:13px;color:rgba(255,255,255,0.6)">או התקשרו ישירות: *9555 | info@pixel-led.co.il</p>
   </div>
 
 </article>

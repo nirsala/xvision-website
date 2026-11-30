@@ -138,7 +138,7 @@ h1.dl .hl,h2.dl .hl{color:var(--blue2);-webkit-text-stroke:1.5px var(--blue2);}
 .scr-msg-label{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:#5fc9ff;letter-spacing:1.5px}
 .scr-msg{font-size:clamp(15px,2vw,19px);font-weight:700;line-height:1.5;color:#fff}
 .scr-msg-sub{font-size:12.5px;color:rgba(255,255,255,.6);line-height:1.6}
-.scr-music{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:11.5px;color:rgba(255,255,255,.5)}
+.scr-music{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:11.5px;color:rgba(255,255,255,0.6)}
 .scr-bars{display:flex;align-items:flex-end;gap:2px;height:14px}
 .scr-bars i{width:3px;background:#5fc9ff;border-radius:2px;animation:eq 1s ease-in-out infinite}
 .scr-bars i:nth-child(1){height:60%}.scr-bars i:nth-child(2){height:100%;animation-delay:.2s}.scr-bars i:nth-child(3){height:45%;animation-delay:.4s}.scr-bars i:nth-child(4){height:80%;animation-delay:.1s}
@@ -328,14 +328,14 @@ footer{background:var(--ink);color:#fff;padding:56px 20px 28px;border-radius:60p
 .footer-inner{max-width:1200px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
 .footer-brand-desc{font-size:14px;color:rgba(255,255,255,.6);line-height:1.7;max-width:250px;margin-top:12px}
-.footer-col h4{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;font-weight:700}
+.footer-col h4{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px;font-weight:700}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
 .footer-col ul a{font-size:14px;color:rgba(255,255,255,.72);transition:color .2s}
 .footer-col ul a:hover{color:var(--blue)}
 .footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.footer-copy{font-size:12px;color:rgba(255,255,255,.4)}
+.footer-copy{font-size:12px;color:rgba(255,255,255,0.6)}
 .footer-links{display:flex;gap:24px}
-.footer-links a{font-size:12px;color:rgba(255,255,255,.4);transition:color .2s}
+.footer-links a{font-size:12px;color:rgba(255,255,255,0.6);transition:color .2s}
 .footer-links a:hover{color:rgba(255,255,255,.8)}
 
 /* reveal (wow-style) */
@@ -393,7 +393,7 @@ nav[role="navigation"] .nav-logo img{height:52px!important;width:auto!important;
 .nav-logo-icon,.nav-logo-text,.nav-logo-sub{display:none!important}
 nav[role="navigation"] ul{display:flex!important;gap:2px!important;list-style:none!important;align-items:center!important;flex-wrap:nowrap!important}
 nav[role="navigation"] ul a{font-size:13px!important;color:#51637a!important;font-weight:600!important;padding:6px 9px!important;border-radius:8px!important;transition:color .2s,background .2s!important;white-space:nowrap!important;text-decoration:none!important}
-nav[role="navigation"] ul a:hover,nav[role="navigation"] ul a.active{color:#2bb6ff!important;background:#eaf5ff!important}
+nav[role="navigation"] ul a:hover,nav[role="navigation"] ul a.active{color:#0a6a9e!important;background:#eaf5ff!important}
 .nav-dds{color:#2bb6ff!important;border:1.5px solid #bfe4fb!important;border-radius:12px!important;padding:4px 11px!important;font-size:12px!important;background:transparent!important}
 .nav-dds:hover{background:#eaf5ff!important}
 nav[role="navigation"] .nav-right{display:flex!important;align-items:center!important;gap:12px!important;flex-shrink:0!important}
@@ -445,6 +445,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 @media(max-width:768px){.pcms-merge{margin:40px 16px;padding:24px 18px}}
 </style>
 <style id="pcms-nav-css">.nav-pcms{position:relative}.nav-pcms>.nav-sub{display:none!important;position:absolute!important;top:100%!important;right:0!important;margin:0!important;padding:10px!important;min-width:420px!important;background:rgba(26,26,26,.98)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:10px!important;box-shadow:0 12px 32px rgba(0,0,0,.45)!important;list-style:none!important;z-index:1000!important;grid-template-columns:1fr 1fr!important;gap:2px 8px!important}.nav-pcms:hover>.nav-sub,.nav-pcms:focus-within>.nav-sub{display:grid!important}.nav-pcms>.nav-sub a{display:block!important;font-size:12.5px!important;color:rgba(255,255,255,.72)!important;padding:7px 10px!important;border:0!important;white-space:nowrap!important}.nav-pcms>.nav-sub a:hover{color:#fff!important;background:rgba(215,29,67,.12)!important}</style>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד */#pixel-cms-content > p:nth-child(5) > a,#pixel-cms-content > p:nth-child(5) > a{color:#b3122f!important}</style>
 </head>
 <body>
 

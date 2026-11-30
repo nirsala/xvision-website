@@ -18,9 +18,9 @@ nav{position:fixed;top:0;right:0;left:0;z-index:300;display:flex;align-items:cen
 .nav-logo-icon{width:32px;height:32px;background:#d71d43;border-radius:6px;display:flex;align-items:center;justify-content:center}
 .nav-logo-icon svg{width:18px;height:18px;fill:#fff}
 .nav-logo-text{font-size:15px;font-weight:900;letter-spacing:2px;color:#fff}
-.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,.4);letter-spacing:1.5px}
+.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,0.6);letter-spacing:1.5px}
 nav ul{display:flex;gap:28px;list-style:none}
-nav ul a{font-size:12px;color:rgba(255,255,255,.45);letter-spacing:.5px;font-weight:500;transition:color .2s}
+nav ul a{font-size:12px;color:rgba(255,255,255,0.6);letter-spacing:.5px;font-weight:500;transition:color .2s}
 nav ul a:hover{color:#fff}
 .nav-right{display:flex;align-items:center;gap:16px}
 .nav-phone{font-size:13px;font-weight:700;color:rgba(255,255,255,.6);direction:ltr}
@@ -28,7 +28,7 @@ nav ul a:hover{color:#fff}
 .nav-cta:hover{box-shadow:0 0 18px rgba(215,29,67,.55)}
 .hero{padding:72px 40px 60px;text-align:center;border-bottom:1px solid rgba(255,255,255,.07)}
 .hero h1{font-size:2.4rem;font-weight:900;margin-bottom:12px}
-.hero p{color:rgba(255,255,255,.5);font-size:1rem}
+.hero p{color:rgba(255,255,255,0.6);font-size:1rem}
 .grid{max-width:1100px;margin:56px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
 .card{background:#222;border:1px solid rgba(255,255,255,.07);border-radius:12px;overflow:hidden;transition:border-color .2s,transform .2s}
 .card:hover{border-color:rgba(215,29,67,.4);transform:translateY(-4px)}
@@ -38,18 +38,18 @@ nav ul a:hover{color:#fff}
 .card h2{font-size:1rem;font-weight:800;margin-bottom:10px;line-height:1.4}
 .card h2 a{color:#fff;transition:color .2s}
 .card h2 a:hover{color:#d71d43}
-.card-meta{font-size:12px;color:rgba(255,255,255,.3)}
+.card-meta{font-size:12px;color:rgba(255,255,255,0.6)}
 footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 56px 32px}
 .footer-inner{max-width:1200px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
 .footer-brand-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .footer-brand-icon{width:28px;height:28px;background:#d71d43;border-radius:5px}
 .footer-brand-name{font-size:14px;font-weight:900;letter-spacing:2px}
-.footer-brand-desc{font-size:13px;color:rgba(255,255,255,.4);line-height:1.7}
-.footer-col h4{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:16px}
+.footer-brand-desc{font-size:13px;color:rgba(255,255,255,0.6);line-height:1.7}
+.footer-col h4{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:10px}
-.footer-col a{font-size:13px;color:rgba(255,255,255,.5);transition:color .2s}
+.footer-col a{font-size:13px;color:rgba(255,255,255,0.6);transition:color .2s}
 .footer-col a:hover{color:#fff}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.06)}
 .footer-copy{font-size:12px;color:rgba(255,255,255,.25)}
@@ -59,6 +59,7 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
 @media(max-width:768px){nav{padding:0 20px}nav ul{display:none}.nav-logo-sub{display:none}footer{padding:40px 20px 24px}.footer-top{grid-template-columns:1fr 1fr;gap:24px}.footer-bottom{flex-direction:column;gap:12px;text-align:center}}
 </style>
 <script src="/analytics.js" defer></script>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד; ברמת class כי הכרטיסים נבנים מחדש */.card-tag{color:#ff6680!important}.footer-copy,.footer-copy a,.footer-links a{color:rgba(255,255,255,.72)!important}</style>
 </head>
 <body>
 <nav>
@@ -87,9 +88,93 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
 <div class="grid">
 
     <article class="card">
+      <a href="/blog/2026-07-22-masach-amdat-kabala.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך עמדת קבלה — ממרחב המתנה ל&quot;ווי לקוח&quot; אמיתי" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-22-masach-amdat-kabala.html">מסך עמדת קבלה — ממרחב המתנה ל&quot;ווי לקוח&quot; אמיתי</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/2026-07-22-masach-digital-livnyan.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך דיגיטלי לבניין — השדרוג שכל בעל נכס צריך לדעת עליו" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <h2><a href="/blog/2026-07-22-masach-digital-livnyan.html">מסך דיגיטלי לבניין — השדרוג שכל בעל נכס צריך לדעת עליו</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-22-masach-knisa-livnyan.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך כניסה לבניין — רושם ראשוני שנשאר" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-22-masach-knisa-livnyan.html">מסך כניסה לבניין — רושם ראשוני שנשאר</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-25-digital-signage-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Digital Signage Israel — The Complete Business Guide for 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-25-digital-signage-israel.html">Digital Signage Israel — The Complete Business Guide for 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-25-led-display-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Display Israel — Your Complete 2026 Buyer's Guide" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-25-led-display-israel.html">LED Display Israel — Your Complete 2026 Buyer's Guide</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-25-led-screen-supplier-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Screen Supplier Israel — How to Choose the Right Partner" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-25-led-screen-supplier-israel.html">LED Screen Supplier Israel — How to Choose the Right Partner</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-25-led-wall-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Wall Israel — Everything You Need to Know Before You Buy" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-25-led-wall-israel.html">LED Wall Israel — Everything You Need to Know Before You Buy</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-25-video-wall-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Video Wall Israel — The Complete Guide for Businesses" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-25-video-wall-israel.html">Video Wall Israel — The Complete Guide for Businesses</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-26-digital-menu-board-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Digital Menu Board Israel — Boost Sales and Streamline Your Restaurant" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-26-digital-menu-board-israel.html">Digital Menu Board Israel — Boost Sales and Streamline Your Restaurant</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-26-led-indoor-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Indoor Israel — Choosing the Right Indoor LED Display for Your Business" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-26-led-indoor-israel.html">LED Indoor Israel — Choosing the Right Indoor LED Display for Your Business</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-26-led-outdoor-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="Outdoor LED Screens in Israel — Specification, Permits and Cost" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-26-led-outdoor-israel.html">Outdoor LED Screens in Israel — Specification, Permits and Cost</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-26-lobby-screen-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Lobby Screen Israel — Why Your Building's First Impression Matters" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-26-lobby-screen-israel.html">Lobby Screen Israel — Why Your Building's First Impression Matters</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-27-spakai-maskai-led-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="ספקי מסכי LED בישראל — איך בוחרים את הספק הנכון לעסק שלכם" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-27-spakai-maskai-led-israel.html">ספקי מסכי LED בישראל — איך בוחרים את הספק הנכון לעסק שלכם</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -108,6 +193,91 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/2026-07-28-mkhirat-maskai-led.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מכירת מסכי LED — כל מה שצריך לדעת לפני הרכישה" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-28-mkhirat-maskai-led.html">מכירת מסכי LED — כל מה שצריך לדעת לפני הרכישה</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/2026-07-28-yevua-maskai-led.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="יבוא מסכי LED לישראל — המדריך המלא" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/2026-07-28-yevua-maskai-led.html">יבוא מסכי LED לישראל — המדריך המלא</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/pillar-xvision-2026.html"><img src="https://xvision.co.il/assets/images/works-s10.jpg" alt="מסכי LED לעסקים — מה לבדוק לפני שחותמים על הצעת מחיר" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED לעסקים</div>
+        <h2><a href="/blog/pillar-xvision-2026.html">מסכי LED לעסקים — מה לבדוק לפני שחותמים על הצעת מחיר</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/pixel-pitch-מדריך.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="P2, P3 או P10 — כך בוחרים Pixel Pitch נכון למסך ה-LED שלך" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריך טכני</div>
+        <h2><a href="/blog/pixel-pitch-מדריך.html">P2, P3 או P10 — כך בוחרים Pixel Pitch נכון למסך ה-LED שלך</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/דשבורד-ניהולי-אוטומטי-לעסק-2026-07-23.html"><img src="https://xvision.co.il/assets/images/works-g05.jpg" alt="דשבורד ניהולי אוטומטי לעסק — כיצד לנהל את כל הנתונים בזמן אמת 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">אוטומציה ו-AI</div>
+        <h2><a href="/blog/דשבורד-ניהולי-אוטומטי-לעסק-2026-07-23.html">דשבורד ניהולי אוטומטי לעסק — כיצד לנהל את כל הנתונים בזמן אמת 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/החזר-השקעה-roi-מסך-led-לעסק.html"><img src="https://xvision.co.il/assets/images/portfolio-store.jpg" alt="ROI מסך LED לעסק — כמה זמן לוקח להחזיר את ההשקעה?" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">ROI מסך LED</div>
+        <h2><a href="/blog/החזר-השקעה-roi-מסך-led-לעסק.html">ROI מסך LED לעסק — כמה זמן לוקח להחזיר את ההשקעה?</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מחיר-מסך-led-לעסק.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="כמה עולה מסך LED לעסק? מדריך המחירים המלא ל-2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מחיר-מסך-led-לעסק.html">כמה עולה מסך LED לעסק? מדריך המחירים המלא ל-2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסך-led-vs-טלוויזיה.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך LED מול טלוויזיה לעסק — השוואה מלאה 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">השוואות</div>
+        <h2><a href="/blog/מסך-led-vs-טלוויזיה.html">מסך LED מול טלוויזיה לעסק — השוואה מלאה 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסך-led-בגשם-עמידות-למים-ודירוג-ip.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="מסך LED בגשם: כל מה שצריך לדעת על עמידות למים, דירוג IP ומסכי חוץ בישראל" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי חוץ</div>
+        <h2><a href="/blog/מסך-led-בגשם-עמידות-למים-ודירוג-ip.html">מסך LED בגשם: כל מה שצריך לדעת על עמידות למים, דירוג IP ומסכי חוץ בישראל</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסך-led-לחנות.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך LED לחנות — המדריך השלם לבחירה, מחיר והתקנה 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריכי עסקים</div>
+        <h2><a href="/blog/מסך-led-לחנות.html">מסך LED לחנות — המדריך השלם לבחירה, מחיר והתקנה 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-led-ai-מותאם-אישית-2026-07-06.html"><img src="https://xvision.co.il/assets/images/works-s04.jpg" alt="מסכי LED עם AI ותוכן מותאם אישית — מדריך מקצועי 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED עם AI</div>
+        <h2><a href="/blog/מסכי-led-ai-מותאם-אישית-2026-07-06.html">מסכי LED עם AI ותוכן מותאם אישית — מדריך מקצועי 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/מסכי-led-אינטראקטיביים-2026-06-28.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך LED אינטראקטיבי: כשהצופה נעשה משתתף — מגע, חיישנים ומחירים" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <div class="card-tag">Interactive LED</div>
@@ -116,10 +286,48 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/מסכי-led-חוצות-outdoor-2026-07-13.html"><img src="https://xvision.co.il/assets/images/works-s04.jpg" alt="מסכי LED חוצות (Outdoor) — מדריך מקצועי 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED חוצות</div>
+        <h2><a href="/blog/מסכי-led-חוצות-outdoor-2026-07-13.html">מסכי LED חוצות (Outdoor) — מדריך מקצועי 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-LED-חיפה-פתרונות-לעסקים-בצפון.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסכי LED בחיפה: בהירות, IP65 ומחיר לפי גודל לעסקים" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכי-LED-חיפה-פתרונות-לעסקים-בצפון.html">מסכי LED בחיפה: בהירות, IP65 ומחיר לפי גודל לעסקים</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-LED-לאולמות-אירועים-השדרוג-שכל-אולם-צריך.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="קיר וידאו LED לאולם אירועים: גודל, פיץ' ומחיר לפי מ&quot;ר" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכי-LED-לאולמות-אירועים-השדרוג-שכל-אולם-צריך.html">קיר וידאו LED לאולם אירועים: גודל, פיץ' ומחיר לפי מ&quot;ר</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-led-לאצטדיונים-ומגרשי-ספורט.html"><img src="https://xvision.co.il/assets/images/works-g08.jpg" alt="מסכי LED לאצטדיונים ומגרשי ספורט — מדריך 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריכי עסקים</div>
+        <h2><a href="/blog/מסכי-led-לאצטדיונים-ומגרשי-ספורט.html">מסכי LED לאצטדיונים ומגרשי ספורט — מדריך 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/מסכי-led-לבנקים.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="שערי מטבע על מסך, תורים דיגיטליים ולקוח שלא שואל &quot;עד מתי&quot; — מסך LED לסניף בנק" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <div class="card-tag">מדריכי עסקים</div>
         <h2><a href="/blog/מסכי-led-לבנקים.html">שערי מטבע על מסך, תורים דיגיטליים ולקוח שלא שואל &quot;עד מתי&quot; — מסך LED לסניף בנק</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-led-לבתי-מלון.html"><img src="https://xvision.co.il/assets/images/portfolio-w6.jpg" alt="מסכי LED לבתי מלון — לובי מרשים, קונסיירז' דיגיטלי ומחירים 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריכי עסקים</div>
+        <h2><a href="/blog/מסכי-led-לבתי-מלון.html">מסכי LED לבתי מלון — לובי מרשים, קונסיירז' דיגיטלי ומחירים 2026</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -140,6 +348,14 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/מסכי-led-לסוכנויות-רכב.html"><img src="https://xvision.co.il/assets/images/portfolio-car.jpg" alt="מסכי LED לסוכנויות רכב ואולמות תצוגה — מדריך 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריכי עסקים</div>
+        <h2><a href="/blog/מסכי-led-לסוכנויות-רכב.html">מסכי LED לסוכנויות רכב ואולמות תצוגה — מדריך 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/מסכי-led-לפארקים.html"><img src="https://xvision.co.il/assets/images/works-s04.jpg" alt="מסכי LED לפארקים וגנים ציבוריים — המדריך המלא 2026" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <div class="card-tag">מסכי LED לפארקים</div>
@@ -148,9 +364,53 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסך LED לקליניקה: מפרט, מחירים ומה לבדוק" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריך</div>
+        <h2><a href="/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html">מסך LED לקליניקה: מפרט, מחירים ומה לבדוק</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסכי LED לתחנות דלק — שילוט שעובד בשמש ובגשם" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html">מסכי LED לתחנות דלק — שילוט שעובד בשמש ובגשם</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-led-תלת-ממד-אנמורפי-2026-07-05.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך תלת-ממד אנמורפי: הגל שנשבר מהמסך — ולמה כל הרחוב מצלם אותו" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">3D Anamorphic</div>
+        <h2><a href="/blog/מסכי-led-תלת-ממד-אנמורפי-2026-07-05.html">מסך תלת-ממד אנמורפי: הגל שנשבר מהמסך — ולמה כל הרחוב מצלם אותו</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכי-בריכה-עמידים-לחוץ-המדריך-לבחירה.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסכי LED לאזור בריכה: מה שמחזיק, מה שמחזיר את עצמו ומה שחשוב לבדוק" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכי-בריכה-עמידים-לחוץ-המדריך-לבחירה.html">מסכי LED לאזור בריכה: מה שמחזיק, מה שמחזיר את עצמו ומה שחשוב לבדוק</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכים-לחדר-ישיבות-המדריך-המלא-2026.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך לחדר ישיבות: כמה אינץ', כמה ניט ומה ההבדל ממסך ביתי" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכים-לחדר-ישיבות-המדריך-המלא-2026.html">מסך לחדר ישיבות: כמה אינץ', כמה ניט ומה ההבדל ממסך ביתי</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/מסכים-לעסקים-השוואה-מלאה-ומדריך-בחירה-2026.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסכים לעסקים: ההשוואה שחוסכת לכם את הטעות היקרה" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <h2><a href="/blog/מסכים-לעסקים-השוואה-מלאה-ומדריך-בחירה-2026.html">מסכים לעסקים: ההשוואה שחוסכת לכם את הטעות היקרה</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/מסכים-מקצועיים-לעסקים-5-תכונות-שחייבים-לדעת.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסכים מקצועיים לעסקים: 5 הבדלים שמשנים הכול" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/מסכים-מקצועיים-לעסקים-5-תכונות-שחייבים-לדעת.html">מסכים מקצועיים לעסקים: 5 הבדלים שמשנים הכול</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -170,9 +430,60 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/פרסום-חוצות-דיגיטלי-פרוגרמטי-dooh-2026-07-21.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="פרסום חוצות דיגיטלי פרוגרמטי (Programmatic DOOH) — המדריך לבעלי מסכים בישראל 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">Programmatic DOOH</div>
+        <h2><a href="/blog/פרסום-חוצות-דיגיטלי-פרוגרמטי-dooh-2026-07-21.html">פרסום חוצות דיגיטלי פרוגרמטי (Programmatic DOOH) — המדריך לבעלי מסכים בישראל 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/קיר-וידאו-LED-כשאחד-מסך-לא-מספיק.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="קיר וידאו LED: כשמסך אחד לא מספיק" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <h2><a href="/blog/קיר-וידאו-LED-כשאחד-מסך-לא-מספיק.html">קיר וידאו LED: כשמסך אחד לא מספיק</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/רשת-מדיה-קמעונאית-מסכי-led-2026-07-07.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="המסכים כבר שלכם — למה לא לגרום להם להרוויח?" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מדריך</div>
+        <h2><a href="/blog/רשת-מדיה-קמעונאית-מסכי-led-2026-07-07.html">המסכים כבר שלכם — למה לא לגרום להם להרוויח?</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/שילוט-דיגיטלי-לאולמות-אירועים-2026-09-07.html"><img src="https://xvision.co.il/assets/images/works-g12.jpg" alt="שילוט דיגיטלי לאולמות אירועים: הכוונה, מיתוג ואולם רב-אירועים" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/שילוט-דיגיטלי-לאולמות-אירועים-2026-09-07.html">שילוט דיגיטלי לאולמות אירועים: הכוונה, מיתוג ואולם רב-אירועים</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/שילוט-דיגיטלי-לבתי-מרקחת.html"><img src="https://xvision.co.il/assets/images/content-retail.jpg" alt="שילוט דיגיטלי לבתי מרקחת" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/שילוט-דיגיטלי-לבתי-מרקחת.html">שילוט דיגיטלי לבתי מרקחת</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/שילוט-דיגיטלי-למפעלים-2026-08-13.html"><img src="https://xvision.co.il/assets/images/works-g14.jpg" alt="שילוט דיגיטלי למפעלים: מסכי בטיחות, יעדי ייצור ועדכוני משמרות" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/שילוט-דיגיטלי-למפעלים-2026-08-13.html">שילוט דיגיטלי למפעלים: מסכי בטיחות, יעדי ייצור ועדכוני משמרות</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/שילוט-דיגיטלי-לעיריות-2026-08-19.html"><img src="https://xvision.co.il/assets/images/works-g11.jpg" alt="שילוט דיגיטלי לעיריות ורשויות מקומיות" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/שילוט-דיגיטלי-לעיריות-2026-08-19.html">שילוט דיגיטלי לעיריות ורשויות מקומיות</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/שילוט-דיגיטלי-לתחנות-דלק-2026-08-27.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="שילוט דיגיטלי לתחנות דלק: מסכי מחיר, חנות נוחות וניהול רשת" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <h2><a href="/blog/שילוט-דיגיטלי-לתחנות-דלק-2026-08-27.html">שילוט דיגיטלי לתחנות דלק: מסכי מחיר, חנות נוחות וניהול רשת</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -193,194 +504,10 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
-      <a href="/blog/שילוט-דיגיטלי-לבתי-מרקחת.html"><img src="https://xvision.co.il/assets/images/content-retail.jpg" alt="שילוט דיגיטלי לבתי מרקחת" class="card-img" loading="lazy"/></a>
+      <a href="/blog/שלט-לד-לחניון-ניהול-תנועה-ופרסום-חכם.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="שלט LED לחניון — ניהול תנועה ופרסום חכם" class="card-img" loading="lazy"/></a>
       <div class="card-body">
-        <h2><a href="/blog/שילוט-דיגיטלי-לבתי-מרקחת.html">שילוט דיגיטלי לבתי מרקחת</a></h2>
-        <div class="card-meta"><time datetime="2026-11-27">עודכן 27.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/שילוט-דיגיטלי-לעיריות-2026-08-19.html"><img src="https://xvision.co.il/assets/images/works-g11.jpg" alt="שילוט דיגיטלי לעיריות ורשויות מקומיות" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/שילוט-דיגיטלי-לעיריות-2026-08-19.html">שילוט דיגיטלי לעיריות ורשויות מקומיות</a></h2>
-        <div class="card-meta"><time datetime="2026-11-27">עודכן 27.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכים-מקצועיים-לעסקים-5-תכונות-שחייבים-לדעת.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסכים מקצועיים לעסקים: 5 הבדלים שמשנים הכול" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכים-מקצועיים-לעסקים-5-תכונות-שחייבים-לדעת.html">מסכים מקצועיים לעסקים: 5 הבדלים שמשנים הכול</a></h2>
-        <div class="card-meta"><time datetime="2026-11-25">עודכן 25.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-22-masach-amdat-kabala.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך עמדת קבלה — ממרחב המתנה ל&quot;ווי לקוח&quot; אמיתי" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-22-masach-amdat-kabala.html">מסך עמדת קבלה — ממרחב המתנה ל&quot;ווי לקוח&quot; אמיתי</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-22-masach-knisa-livnyan.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך כניסה לבניין — רושם ראשוני שנשאר" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-22-masach-knisa-livnyan.html">מסך כניסה לבניין — רושם ראשוני שנשאר</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-25-digital-signage-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Digital Signage Israel — The Complete Business Guide for 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-25-digital-signage-israel.html">Digital Signage Israel — The Complete Business Guide for 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-25-led-display-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Display Israel — Your Complete 2026 Buyer's Guide" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-25-led-display-israel.html">LED Display Israel — Your Complete 2026 Buyer's Guide</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-25-led-screen-supplier-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Screen Supplier Israel — How to Choose the Right Partner" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-25-led-screen-supplier-israel.html">LED Screen Supplier Israel — How to Choose the Right Partner</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-25-led-wall-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Wall Israel — Everything You Need to Know Before You Buy" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-25-led-wall-israel.html">LED Wall Israel — Everything You Need to Know Before You Buy</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-25-video-wall-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Video Wall Israel — The Complete Guide for Businesses" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-25-video-wall-israel.html">Video Wall Israel — The Complete Guide for Businesses</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-26-digital-menu-board-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Digital Menu Board Israel — Boost Sales and Streamline Your Restaurant" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-26-digital-menu-board-israel.html">Digital Menu Board Israel — Boost Sales and Streamline Your Restaurant</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-26-led-indoor-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="LED Indoor Israel — Choosing the Right Indoor LED Display for Your Business" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-26-led-indoor-israel.html">LED Indoor Israel — Choosing the Right Indoor LED Display for Your Business</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-26-led-outdoor-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="Outdoor LED Screens in Israel — Specification, Permits and Cost" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-26-led-outdoor-israel.html">Outdoor LED Screens in Israel — Specification, Permits and Cost</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-26-lobby-screen-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Lobby Screen Israel — Why Your Building's First Impression Matters" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-26-lobby-screen-israel.html">Lobby Screen Israel — Why Your Building's First Impression Matters</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-27-spakai-maskai-led-israel.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="ספקי מסכי LED בישראל — איך בוחרים את הספק הנכון לעסק שלכם" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-27-spakai-maskai-led-israel.html">ספקי מסכי LED בישראל — איך בוחרים את הספק הנכון לעסק שלכם</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-28-mkhirat-maskai-led.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מכירת מסכי LED — כל מה שצריך לדעת לפני הרכישה" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-28-mkhirat-maskai-led.html">מכירת מסכי LED — כל מה שצריך לדעת לפני הרכישה</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/2026-07-28-yevua-maskai-led.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="יבוא מסכי LED לישראל — המדריך המלא" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/2026-07-28-yevua-maskai-led.html">יבוא מסכי LED לישראל — המדריך המלא</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מחיר-מסך-led-לעסק.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="כמה עולה מסך LED לעסק? מדריך המחירים המלא ל-2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מחיר-מסך-led-לעסק.html">כמה עולה מסך LED לעסק? מדריך המחירים המלא ל-2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-LED-לאולמות-אירועים-השדרוג-שכל-אולם-צריך.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="קיר וידאו LED לאולם אירועים: גודל, פיץ' ומחיר לפי מ&quot;ר" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכי-LED-לאולמות-אירועים-השדרוג-שכל-אולם-צריך.html">קיר וידאו LED לאולם אירועים: גודל, פיץ' ומחיר לפי מ&quot;ר</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסך LED לקליניקה: מפרט, מחירים ומה לבדוק" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריך</div>
-        <h2><a href="/blog/מסכי-led-לקליניקות-ומרפאות-מומלץ-2026.html">מסך LED לקליניקה: מפרט, מחירים ומה לבדוק</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסכי LED לתחנות דלק — שילוט שעובד בשמש ובגשם" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html">מסכי LED לתחנות דלק — שילוט שעובד בשמש ובגשם</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-בריכה-עמידים-לחוץ-המדריך-לבחירה.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסכי LED לאזור בריכה: מה שמחזיק, מה שמחזיר את עצמו ומה שחשוב לבדוק" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכי-בריכה-עמידים-לחוץ-המדריך-לבחירה.html">מסכי LED לאזור בריכה: מה שמחזיק, מה שמחזיר את עצמו ומה שחשוב לבדוק</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכים-לחדר-ישיבות-המדריך-המלא-2026.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך לחדר ישיבות: כמה אינץ', כמה ניט ומה ההבדל ממסך ביתי" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכים-לחדר-ישיבות-המדריך-המלא-2026.html">מסך לחדר ישיבות: כמה אינץ', כמה ניט ומה ההבדל ממסך ביתי</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/רשת-מדיה-קמעונאית-מסכי-led-2026-07-07.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="המסכים כבר שלכם — למה לא לגרום להם להרוויח?" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריך</div>
-        <h2><a href="/blog/רשת-מדיה-קמעונאית-מסכי-led-2026-07-07.html">המסכים כבר שלכם — למה לא לגרום להם להרוויח?</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/שילוט-דיגיטלי-לאולמות-אירועים-2026-09-07.html"><img src="https://xvision.co.il/assets/images/works-g12.jpg" alt="שילוט דיגיטלי לאולמות אירועים: הכוונה, מיתוג ואולם רב-אירועים" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/שילוט-דיגיטלי-לאולמות-אירועים-2026-09-07.html">שילוט דיגיטלי לאולמות אירועים: הכוונה, מיתוג ואולם רב-אירועים</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/שילוט-דיגיטלי-למפעלים-2026-08-13.html"><img src="https://xvision.co.il/assets/images/works-g14.jpg" alt="שילוט דיגיטלי למפעלים: מסכי בטיחות, יעדי ייצור ועדכוני משמרות" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/שילוט-דיגיטלי-למפעלים-2026-08-13.html">שילוט דיגיטלי למפעלים: מסכי בטיחות, יעדי ייצור ועדכוני משמרות</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/שילוט-דיגיטלי-לתחנות-דלק-2026-08-27.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="שילוט דיגיטלי לתחנות דלק: מסכי מחיר, חנות נוחות וניהול רשת" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/שילוט-דיגיטלי-לתחנות-דלק-2026-08-27.html">שילוט דיגיטלי לתחנות דלק: מסכי מחיר, חנות נוחות וניהול רשת</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
+        <h2><a href="/blog/שלט-לד-לחניון-ניהול-תנועה-ופרסום-חכם.html">שלט LED לחניון — ניהול תנועה ופרסום חכם</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
     <article class="card">
@@ -388,140 +515,30 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       <div class="card-body">
         <div class="card-tag">מדריך</div>
         <h2><a href="/blog/תוכנה-לשילוט-דיגיטלי-מדריך-CMS-2026.html">איך בוחרים CMS למסכי ה-LED בעסק — מדריך קצר לפני הקנייה</a></h2>
-        <div class="card-meta"><time datetime="2026-11-23">עודכן 23.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/pillar-xvision-2026.html"><img src="https://xvision.co.il/assets/images/works-s10.jpg" alt="מסכי LED לעסקים — מה לבדוק לפני שחותמים על הצעת מחיר" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED לעסקים</div>
-        <h2><a href="/blog/pillar-xvision-2026.html">מסכי LED לעסקים — מה לבדוק לפני שחותמים על הצעת מחיר</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/pixel-pitch-מדריך.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="P2, P3 או P10 — כך בוחרים Pixel Pitch נכון למסך ה-LED שלך" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריך טכני</div>
-        <h2><a href="/blog/pixel-pitch-מדריך.html">P2, P3 או P10 — כך בוחרים Pixel Pitch נכון למסך ה-LED שלך</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/דשבורד-ניהולי-אוטומטי-לעסק-2026-07-23.html"><img src="https://xvision.co.il/assets/images/works-g05.jpg" alt="דשבורד ניהולי אוטומטי לעסק — כיצד לנהל את כל הנתונים בזמן אמת 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">אוטומציה ו-AI</div>
-        <h2><a href="/blog/דשבורד-ניהולי-אוטומטי-לעסק-2026-07-23.html">דשבורד ניהולי אוטומטי לעסק — כיצד לנהל את כל הנתונים בזמן אמת 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/החזר-השקעה-roi-מסך-led-לעסק.html"><img src="https://xvision.co.il/assets/images/portfolio-store.jpg" alt="ROI מסך LED לעסק — כמה זמן לוקח להחזיר את ההשקעה?" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">ROI מסך LED</div>
-        <h2><a href="/blog/החזר-השקעה-roi-מסך-led-לעסק.html">ROI מסך LED לעסק — כמה זמן לוקח להחזיר את ההשקעה?</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסך-led-vs-טלוויזיה.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך LED מול טלוויזיה לעסק — השוואה מלאה 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">השוואות</div>
-        <h2><a href="/blog/מסך-led-vs-טלוויזיה.html">מסך LED מול טלוויזיה לעסק — השוואה מלאה 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסך-led-בגשם-עמידות-למים-ודירוג-ip.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="מסך LED בגשם: כל מה שצריך לדעת על עמידות למים, דירוג IP ומסכי חוץ בישראל" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי חוץ</div>
-        <h2><a href="/blog/מסך-led-בגשם-עמידות-למים-ודירוג-ip.html">מסך LED בגשם: כל מה שצריך לדעת על עמידות למים, דירוג IP ומסכי חוץ בישראל</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסך-led-לחנות.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך LED לחנות — המדריך השלם לבחירה, מחיר והתקנה 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריכי עסקים</div>
-        <h2><a href="/blog/מסך-led-לחנות.html">מסך LED לחנות — המדריך השלם לבחירה, מחיר והתקנה 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-ai-מותאם-אישית-2026-07-06.html"><img src="https://xvision.co.il/assets/images/works-s04.jpg" alt="מסכי LED עם AI ותוכן מותאם אישית — מדריך מקצועי 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED עם AI</div>
-        <h2><a href="/blog/מסכי-led-ai-מותאם-אישית-2026-07-06.html">מסכי LED עם AI ותוכן מותאם אישית — מדריך מקצועי 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-חוצות-outdoor-2026-07-13.html"><img src="https://xvision.co.il/assets/images/works-s04.jpg" alt="מסכי LED חוצות (Outdoor) — מדריך מקצועי 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED חוצות</div>
-        <h2><a href="/blog/מסכי-led-חוצות-outdoor-2026-07-13.html">מסכי LED חוצות (Outdoor) — מדריך מקצועי 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-LED-חיפה-פתרונות-לעסקים-בצפון.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="מסכי LED בחיפה: בהירות, IP65 ומחיר לפי גודל לעסקים" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/מסכי-LED-חיפה-פתרונות-לעסקים-בצפון.html">מסכי LED בחיפה: בהירות, IP65 ומחיר לפי גודל לעסקים</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-לאצטדיונים-ומגרשי-ספורט.html"><img src="https://xvision.co.il/assets/images/works-g08.jpg" alt="מסכי LED לאצטדיונים ומגרשי ספורט — מדריך 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריכי עסקים</div>
-        <h2><a href="/blog/מסכי-led-לאצטדיונים-ומגרשי-ספורט.html">מסכי LED לאצטדיונים ומגרשי ספורט — מדריך 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-לבתי-מלון.html"><img src="https://xvision.co.il/assets/images/portfolio-w6.jpg" alt="מסכי LED לבתי מלון — לובי מרשים, קונסיירז' דיגיטלי ומחירים 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריכי עסקים</div>
-        <h2><a href="/blog/מסכי-led-לבתי-מלון.html">מסכי LED לבתי מלון — לובי מרשים, קונסיירז' דיגיטלי ומחירים 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-לסוכנויות-רכב.html"><img src="https://xvision.co.il/assets/images/portfolio-car.jpg" alt="מסכי LED לסוכנויות רכב ואולמות תצוגה — מדריך 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מדריכי עסקים</div>
-        <h2><a href="/blog/מסכי-led-לסוכנויות-רכב.html">מסכי LED לסוכנויות רכב ואולמות תצוגה — מדריך 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/מסכי-led-תלת-ממד-אנמורפי-2026-07-05.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="מסך תלת-ממד אנמורפי: הגל שנשבר מהמסך — ולמה כל הרחוב מצלם אותו" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">3D Anamorphic</div>
-        <h2><a href="/blog/מסכי-led-תלת-ממד-אנמורפי-2026-07-05.html">מסך תלת-ממד אנמורפי: הגל שנשבר מהמסך — ולמה כל הרחוב מצלם אותו</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/פרסום-חוצות-דיגיטלי-פרוגרמטי-dooh-2026-07-21.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="פרסום חוצות דיגיטלי פרוגרמטי (Programmatic DOOH) — המדריך לבעלי מסכים בישראל 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">Programmatic DOOH</div>
-        <h2><a href="/blog/פרסום-חוצות-דיגיטלי-פרוגרמטי-dooh-2026-07-21.html">פרסום חוצות דיגיטלי פרוגרמטי (Programmatic DOOH) — המדריך לבעלי מסכים בישראל 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/שלט-לד-לחניון-ניהול-תנועה-ופרסום-חכם.html"><img src="https://xvision.co.il/assets/images/led-module.jpg" alt="שלט LED לחניון — ניהול תנועה ופרסום חכם" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <h2><a href="/blog/שלט-לד-לחניון-ניהול-תנועה-ופרסום-חכם.html">שלט LED לחניון — ניהול תנועה ופרסום חכם</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
     <article class="card">
       <a href="/blog/תחזוקת-מסכי-LED-מקצועית-המדריך-המלא-של-Pixel-by-Keshet-לאורך.html"><img src="https://xvision.co.il/assets/images/portfolio-w2.jpg" alt="50,000 שעות או 20,000 — כמה יחזיק מסך ה-LED שלך?" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <h2><a href="/blog/תחזוקת-מסכי-LED-מקצועית-המדריך-המלא-של-Pixel-by-Keshet-לאורך.html">50,000 שעות או 20,000 — כמה יחזיק מסך ה-LED שלך?</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-0-2026-07-29.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לחנויות: פתרון דיגיטלי מתקדם של Pixel by Keshet להעלאת מכירות" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסך לד לחנויות</div>
+        <h2><a href="/blog/led-article-0-2026-07-29.html">מסכי LED לחנויות: פתרון דיגיטלי מתקדם של Pixel by Keshet להעלאת מכירות</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-1-2026-07-30.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="שילוט דיגיטלי למסעדות: P4–P5, מ-₪3,000 ומדריך 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">שילוט דיגיטלי למסעדות</div>
+        <h2><a href="/blog/led-article-1-2026-07-30.html">שילוט דיגיטלי למסעדות: P4–P5, מ-₪3,000 ומדריך 2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
     <article class="card">
@@ -529,6 +546,46 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       <div class="card-body">
         <div class="card-tag">מסכי LED חיפה</div>
         <h2><a href="/blog/led-article-10-2026-08-08.html">מסכי LED בחיפה: IP65, anti-salt ומחירון לפי גודל</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-16-2026-05-07.html"><img src="https://xvision.co.il/assets/images/works-s05.jpg" alt="מסכי LED לספורט: P4 או P8 — מה מתאים לאצטדיון, לחדר כושר ולמגרש?" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED ספורט</div>
+        <h2><a href="/blog/led-article-16-2026-05-07.html">מסכי LED לספורט: P4 או P8 — מה מתאים לאצטדיון, לחדר כושר ולמגרש?</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-18-2026-07-22.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="שילוט דיגיטלי למרפאות: P2–P2.5, IP65 ומ-₪3,000" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">שילוט דיגיטלי בריאות</div>
+        <h2><a href="/blog/led-article-18-2026-07-22.html">שילוט דיגיטלי למרפאות: P2–P2.5, IP65 ומ-₪3,000</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-2-2026-07-31.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך LED חיצוני ושלט חוצות דיגיטלי: IP65, 8,000 ניט" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED חיצוניים</div>
+        <h2><a href="/blog/led-article-2-2026-07-31.html">מסך LED חיצוני ושלט חוצות דיגיטלי: IP65, 8,000 ניט</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-20-2026-07-24.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="תצוגת ויטרינה LED לחנות: 2,000–4,000 ניט ומ-₪3,000" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">תצוגות ויטרינה LED</div>
+        <h2><a href="/blog/led-article-20-2026-07-24.html">תצוגת ויטרינה LED לחנות: 2,000–4,000 ניט ומ-₪3,000</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-21-2026-05-12.html"><img src="https://xvision.co.il/assets/images/works-s02.jpg" alt="מסכי LED בפתח תקווה: מחיר מ-3,000 ₪, ניט ו-Pixel Pitch" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED פתח תקווה</div>
+        <h2><a href="/blog/led-article-21-2026-05-12.html">מסכי LED בפתח תקווה: מחיר מ-3,000 ₪, ניט ו-Pixel Pitch</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -549,10 +606,26 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/led-article-22-2026-07-26.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED ברמת גן — שלטי לד לעסקים מ-3,000₪, IP65" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED רמת גן</div>
+        <h2><a href="/blog/led-article-22-2026-07-26.html">מסכי LED ברמת גן — שלטי לד לעסקים מ-3,000₪, IP65</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/led-article-23-2026-05-14.html"><img src="https://xvision.co.il/assets/images/works-g04.jpg" alt="היתר שלט חוצות דיגיטלי: המדריך המלא לקבלת היתר ב-2026" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <div class="card-tag">היתר שלט חוצות</div>
         <h2><a href="/blog/led-article-23-2026-05-14.html">היתר שלט חוצות דיגיטלי: המדריך המלא לקבלת היתר ב-2026</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-23-2026-07-27.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="היתר שלט חוצות דיגיטלי — 6 שלבים ומפרט מאושר 2026" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">היתר שלט חוצות</div>
+        <h2><a href="/blog/led-article-23-2026-07-27.html">היתר שלט חוצות דיגיטלי — 6 שלבים ומפרט מאושר 2026</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -565,10 +638,50 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
       </div>
     </article>
     <article class="card">
+      <a href="/blog/led-article-3-2026-08-01.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Pixel CMS לניהול מסכי LED: המדריך המלא" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מערכת ניהול תוכן</div>
+        <h2><a href="/blog/led-article-3-2026-08-01.html">Pixel CMS לניהול מסכי LED: המדריך המלא</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-33-2026-07-23.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לסופרמרקט: פיץ׳, בהירות ומחיר מ-3,000 ₪" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED לסופרמרקט</div>
+        <h2><a href="/blog/led-article-33-2026-07-23.html">מסכי LED לסופרמרקט: פיץ׳, בהירות ומחיר מ-3,000 ₪</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-4-2026-08-02.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך ללובי בניין — מדריך בחירה: פיץ׳, ניט ומחיר" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסך ללובי בניין</div>
+        <h2><a href="/blog/led-article-4-2026-08-02.html">מסך ללובי בניין — מדריך בחירה: פיץ׳, ניט ומחיר</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-5-2026-08-03.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לבריכה במלון: מפרט, עמידות ומה לבדוק לפני התקנה" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">מסכי LED לבריכה</div>
+        <h2><a href="/blog/led-article-5-2026-08-03.html">מסכי LED לבריכה במלון: מפרט, עמידות ומה לבדוק לפני התקנה</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
       <a href="/blog/led-article-6-2026-08-04.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED למלונות: מפרט לפי אזור במלון ומחירון לפי גודל" class="card-img" loading="lazy"/></a>
       <div class="card-body">
         <div class="card-tag">מסכי LED מלונות</div>
         <h2><a href="/blog/led-article-6-2026-08-04.html">מסכי LED למלונות: מפרט לפי אזור במלון ומחירון לפי גודל</a></h2>
+        <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="/blog/led-article-7-2026-08-05.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="7 שלבים להקמת שילוט דיגיטלי ברשת סניפים" class="card-img" loading="lazy"/></a>
+      <div class="card-body">
+        <div class="card-tag">שילוט דיגיטלי לרשתות</div>
+        <h2><a href="/blog/led-article-7-2026-08-05.html">7 שלבים להקמת שילוט דיגיטלי ברשת סניפים</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
       </div>
     </article>
@@ -586,118 +699,6 @@ footer{background:#222;border-top:1px solid rgba(255,255,255,.07);padding:56px 5
         <div class="card-tag">מסכי LED ירושלים</div>
         <h2><a href="/blog/led-article-9-2026-08-07.html">מסכי LED בירושלים: בהירות, IP65 ומחירון לפי גודל</a></h2>
         <div class="card-meta"><time datetime="2026-11-30">עודכן 30.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-0-2026-07-29.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לחנויות: פתרון דיגיטלי מתקדם של Pixel by Keshet להעלאת מכירות" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסך לד לחנויות</div>
-        <h2><a href="/blog/led-article-0-2026-07-29.html">מסכי LED לחנויות: פתרון דיגיטלי מתקדם של Pixel by Keshet להעלאת מכירות</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-1-2026-07-30.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="שילוט דיגיטלי למסעדות: P4–P5, מ-₪3,000 ומדריך 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">שילוט דיגיטלי למסעדות</div>
-        <h2><a href="/blog/led-article-1-2026-07-30.html">שילוט דיגיטלי למסעדות: P4–P5, מ-₪3,000 ומדריך 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-16-2026-05-07.html"><img src="https://xvision.co.il/assets/images/works-s05.jpg" alt="מסכי LED לספורט: P4 או P8 — מה מתאים לאצטדיון, לחדר כושר ולמגרש?" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED ספורט</div>
-        <h2><a href="/blog/led-article-16-2026-05-07.html">מסכי LED לספורט: P4 או P8 — מה מתאים לאצטדיון, לחדר כושר ולמגרש?</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-18-2026-07-22.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="שילוט דיגיטלי למרפאות: P2–P2.5, IP65 ומ-₪3,000" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">שילוט דיגיטלי בריאות</div>
-        <h2><a href="/blog/led-article-18-2026-07-22.html">שילוט דיגיטלי למרפאות: P2–P2.5, IP65 ומ-₪3,000</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-2-2026-07-31.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך LED חיצוני ושלט חוצות דיגיטלי: IP65, 8,000 ניט" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED חיצוניים</div>
-        <h2><a href="/blog/led-article-2-2026-07-31.html">מסך LED חיצוני ושלט חוצות דיגיטלי: IP65, 8,000 ניט</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-20-2026-07-24.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="תצוגת ויטרינה LED לחנות: 2,000–4,000 ניט ומ-₪3,000" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">תצוגות ויטרינה LED</div>
-        <h2><a href="/blog/led-article-20-2026-07-24.html">תצוגת ויטרינה LED לחנות: 2,000–4,000 ניט ומ-₪3,000</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-21-2026-05-12.html"><img src="https://xvision.co.il/assets/images/works-s02.jpg" alt="מסכי LED בפתח תקווה: מחיר מ-3,000 ₪, ניט ו-Pixel Pitch" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED פתח תקווה</div>
-        <h2><a href="/blog/led-article-21-2026-05-12.html">מסכי LED בפתח תקווה: מחיר מ-3,000 ₪, ניט ו-Pixel Pitch</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-22-2026-07-26.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED ברמת גן — שלטי לד לעסקים מ-3,000₪, IP65" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED רמת גן</div>
-        <h2><a href="/blog/led-article-22-2026-07-26.html">מסכי LED ברמת גן — שלטי לד לעסקים מ-3,000₪, IP65</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-23-2026-07-27.html"><img src="https://xvision.co.il/assets/images/services/svc-outdoor.jpg" alt="היתר שלט חוצות דיגיטלי — 6 שלבים ומפרט מאושר 2026" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">היתר שלט חוצות</div>
-        <h2><a href="/blog/led-article-23-2026-07-27.html">היתר שלט חוצות דיגיטלי — 6 שלבים ומפרט מאושר 2026</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-3-2026-08-01.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="Pixel CMS לניהול מסכי LED: המדריך המלא" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מערכת ניהול תוכן</div>
-        <h2><a href="/blog/led-article-3-2026-08-01.html">Pixel CMS לניהול מסכי LED: המדריך המלא</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-33-2026-07-23.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לסופרמרקט: פיץ׳, בהירות ומחיר מ-3,000 ₪" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED לסופרמרקט</div>
-        <h2><a href="/blog/led-article-33-2026-07-23.html">מסכי LED לסופרמרקט: פיץ׳, בהירות ומחיר מ-3,000 ₪</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-4-2026-08-02.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסך ללובי בניין — מדריך בחירה: פיץ׳, ניט ומחיר" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסך ללובי בניין</div>
-        <h2><a href="/blog/led-article-4-2026-08-02.html">מסך ללובי בניין — מדריך בחירה: פיץ׳, ניט ומחיר</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-5-2026-08-03.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="מסכי LED לבריכה במלון: מפרט, עמידות ומה לבדוק לפני התקנה" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">מסכי LED לבריכה</div>
-        <h2><a href="/blog/led-article-5-2026-08-03.html">מסכי LED לבריכה במלון: מפרט, עמידות ומה לבדוק לפני התקנה</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
-      </div>
-    </article>
-    <article class="card">
-      <a href="/blog/led-article-7-2026-08-05.html"><img src="https://xvision.co.il/assets/images/services/svc-indoor.jpg" alt="7 שלבים להקמת שילוט דיגיטלי ברשת סניפים" class="card-img" loading="lazy"/></a>
-      <div class="card-body">
-        <div class="card-tag">שילוט דיגיטלי לרשתות</div>
-        <h2><a href="/blog/led-article-7-2026-08-05.html">7 שלבים להקמת שילוט דיגיטלי ברשת סניפים</a></h2>
-        <div class="card-meta"><time datetime="2026-11-22">עודכן 22.11.2026</time></div>
       </div>
     </article>
 </div>

@@ -31,16 +31,16 @@ nav{position:fixed;top:0;right:0;left:0;z-index:300;display:flex;align-items:cen
 .nav-logo-icon{width:32px;height:32px;background:#d71d43;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .nav-logo-icon svg{width:18px;height:18px;fill:#fff}
 .nav-logo-text{font-size:15px;font-weight:900;letter-spacing:2px;color:#fff}
-.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,.4);letter-spacing:1.5px;margin-right:2px}
+.nav-logo-sub{font-size:10px;font-weight:500;color:rgba(255,255,255,0.6);letter-spacing:1.5px;margin-right:2px}
 nav ul{display:flex;gap:28px;list-style:none}
-nav ul a{font-size:12px;color:rgba(255,255,255,.45);letter-spacing:.5px;font-weight:500;transition:color .2s;padding-bottom:3px}
+nav ul a{font-size:12px;color:rgba(255,255,255,0.6);letter-spacing:.5px;font-weight:500;transition:color .2s;padding-bottom:3px}
 nav ul a:hover{color:#fff}
 .nav-right{display:flex;align-items:center;gap:16px}
 .nav-phone{font-size:13px;font-weight:700;color:rgba(255,255,255,.6);direction:ltr}
 .nav-cta{padding:10px 22px;border-radius:5px;background:#d71d43;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;transition:box-shadow .2s}
 .nav-cta:hover{box-shadow:0 0 18px rgba(215,29,67,.55)}
-.breadcrumb{max-width:860px;margin:32px auto 0;padding:0 24px;font-size:13px;color:rgba(255,255,255,.35)}
-.breadcrumb a{color:rgba(255,255,255,.35);transition:color .2s}
+.breadcrumb{max-width:860px;margin:32px auto 0;padding:0 24px;font-size:13px;color:rgba(255,255,255,0.6)}
+.breadcrumb a{color:rgba(255,255,255,0.6);transition:color .2s}
 .breadcrumb a:hover{color:#fff}
 .breadcrumb span{margin:0 6px}
 article{max-width:860px;margin:28px auto 100px;padding:0 24px}
@@ -54,7 +54,7 @@ article strong{color:#fff}
 article em{color:#d71d43;font-style:normal;font-weight:700}
 article a{color:#d71d43}
 article a:hover{text-decoration:underline}
-.article-meta{font-size:13px;color:rgba(255,255,255,.35);margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.article-meta{font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .article-meta-tag{background:rgba(215,29,67,.15);color:#d71d43;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px}
 .rec-box{background:rgba(215,29,67,.08);border:1px solid rgba(215,29,67,.3);border-radius:12px;padding:24px 28px;margin:28px 0}
 .rec-box h3{color:#d71d43;margin-top:0}
@@ -62,9 +62,9 @@ article a:hover{text-decoration:underline}
 .stat-box{background:rgba(255,255,255,.04);border-right:3px solid #d71d43;border-radius:8px;padding:18px 22px;margin:22px 0}
 .stat-box .stat-num{font-size:1.8rem;font-weight:900;color:#d71d43;display:block;margin-bottom:4px}
 .quote-box{background:rgba(255,255,255,.04);border-radius:10px;padding:20px 26px;margin:24px 0;font-style:italic;color:rgba(255,255,255,.85)}
-.quote-box cite{display:block;margin-top:10px;font-size:13px;color:rgba(255,255,255,.4);font-style:normal}
+.quote-box cite{display:block;margin-top:10px;font-size:13px;color:rgba(255,255,255,0.6);font-style:normal}
 .comparison-table{width:100%;border-collapse:collapse;margin:20px 0}
-.comparison-table th{background:rgba(255,255,255,.06);padding:12px 16px;text-align:right;font-size:13px;font-weight:700;color:rgba(255,255,255,.5);border-bottom:1px solid rgba(255,255,255,.08)}
+.comparison-table th{background:rgba(255,255,255,.06);padding:12px 16px;text-align:right;font-size:13px;font-weight:700;color:rgba(255,255,255,0.6);border-bottom:1px solid rgba(255,255,255,.08)}
 .comparison-table td{padding:12px 16px;font-size:14px;color:rgba(255,255,255,.75);border-bottom:1px solid rgba(255,255,255,.05)}
 .comparison-table tr.highlight td{background:rgba(215,29,67,.06);color:#fff}
 .comparison-table td:first-child{font-weight:700;color:#fff}
@@ -78,6 +78,7 @@ article a:hover{text-decoration:underline}
   <script src="/analytics.js" defer></script>
   <link rel="alternate" hreflang="he" href="https://xvision.co.il/blog/תוכנה-לשילוט-דיגיטלי-מדריך-CMS-2026.html"/>
   <link rel="alternate" hreflang="x-default" href="https://xvision.co.il/blog/תוכנה-לשילוט-דיגיטלי-מדריך-CMS-2026.html"/>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד */.article-meta-tag:nth-child(1),.article-meta-tag:nth-child(2),.field-label,.rec-box > h3,p:nth-child(12) > a[href$="cms.html"],p:nth-child(16) > a[href$="cms.html"],p:nth-child(23) > a:nth-child(2),p:nth-child(23) > a[href$="cms.html"],p:nth-child(3) > a,p:nth-child(30) > a,p:nth-child(36) > a[href$="cms.html"],p:nth-child(40) > a[href$="cms.html"],p:nth-child(46) > a,tr:nth-child(1) > td:nth-child(3) > a,tr:nth-child(2) > td:nth-child(3) > a,tr:nth-child(3) > td:nth-child(3) > a,tr:nth-child(4) > td:nth-child(3) > a{color:#ff6680!important}</style>
 </head>
 <body>
 <nav>
@@ -228,7 +229,7 @@ article a:hover{text-decoration:underline}
     <h2>רוצים לנהל את המסכים שלכם בצורה חכמה?</h2>
     <p>Pixel CMS by Keshet — תוכנת ניהול התוכן המומלצת לשילוט דיגיטלי בישראל.<br/>ניהול בענן, ממשק עברי, תמיכה מקומית 24/7.</p>
     <a href="/תוכנה-לשילוט-דיגיטלי-בענן.html" class="cta-btn">תוכנת שילוט דיגיטלי — Pixel CMS ←</a>
-    <p style="margin-top:12px;font-size:13px;color:rgba(255,255,255,.4)">או התקשרו ישירות: *9555</p>
+    <p style="margin-top:12px;font-size:13px;color:rgba(255,255,255,0.6)">או התקשרו ישירות: *9555</p>
   </div>
 
   <h2>שאלות נפוצות — ניהול תוכן למסכי LED</h2>

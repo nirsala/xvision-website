@@ -64,7 +64,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#1A1A1A;--bg2:#222222;--bg3:#2C2C2C;--card:#303030;
-  --line:rgba(255,255,255,0.07);--white:#FFFFFF;--muted:rgba(255,255,255,0.42);
+  --line:rgba(255,255,255,0.07);--white:#FFFFFF;--muted:rgba(255,255,255,0.6);
   --blue:  #d71d43;--blue2: #e8234f;--green:#00D97E;
 }
 html{scroll-behavior:smooth}
@@ -401,7 +401,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:48px 56px 
 .footer-brand-desc{font-size:13px;color:var(--muted);line-height:1.7;max-width:240px;margin-top:12px;}
 .footer-col h4{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-bottom:16px;font-weight:700;}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
-.footer-col ul a{font-size:13px;color:rgba(255,255,255,.5);transition:color .2s;}
+.footer-col ul a{font-size:13px;color:rgba(255,255,255,0.6);transition:color .2s;}
 .footer-col ul a:hover{color:#fff}
 .footer-bottom{display:flex;align-items:center;justify-content:space-between;}
 .footer-copy{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.5px;}
@@ -449,7 +449,7 @@ nav[role="navigation"] .nav-logo{display:flex!important;align-items:center!impor
 nav[role="navigation"] .nav-logo img{height:52px!important;width:auto!important;object-fit:contain!important;display:block!important}
 .nav-logo-icon,.nav-logo-text,.nav-logo-sub{display:none!important}
 nav[role="navigation"] ul{display:flex!important;gap:2px!important;list-style:none!important;align-items:center!important;flex-wrap:nowrap!important}
-nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,.5)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
+nav[role="navigation"] ul a{font-size:12px!important;color:rgba(255,255,255,0.6)!important;letter-spacing:.3px!important;font-weight:500!important;padding:5px 8px!important;border-radius:6px!important;transition:color .2s!important;white-space:nowrap!important;text-decoration:none!important;position:relative!important}
 nav[role="navigation"] ul a:hover,nav[role="navigation"] ul a.active{color:#fff!important;background:rgba(255,255,255,.05)!important}
 .nav-dds{color:#d71d43!important;border:1px solid rgba(215,29,67,.35)!important;border-radius:12px!important;padding:3px 10px!important;font-size:11px!important;background:transparent!important}
 .nav-dds:hover{color:#d71d43!important;background:rgba(215,29,67,.08)!important}
@@ -469,7 +469,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 .faq-item{border:1px solid rgba(255,255,255,.1);border-radius:10px;margin-bottom:12px;overflow:hidden;background:rgba(255,255,255,.03)}
 .faq-item summary{padding:18px 22px;font-size:.95rem;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:#fff}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,.4);transition:transform .2s;flex-shrink:0;margin-right:12px}
+.faq-item summary::after{content:"+";font-size:1.2rem;font-weight:300;color:rgba(255,255,255,0.6);transition:transform .2s;flex-shrink:0;margin-right:12px}
 .faq-item[open] summary::after{transform:rotate(45deg)}
 .faq-item .faq-answer{padding:0 22px 18px;font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.7}
 </style>
@@ -489,6 +489,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 @media(max-width:768px){.pcms-merge{margin:40px 16px;padding:24px 18px}}
 </style>
 <style id="pcms-nav-css">.nav-pcms{position:relative}.nav-pcms>.nav-sub{display:none!important;position:absolute!important;top:100%!important;right:0!important;margin:0!important;padding:10px!important;min-width:420px!important;background:rgba(26,26,26,.98)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:10px!important;box-shadow:0 12px 32px rgba(0,0,0,.45)!important;list-style:none!important;z-index:1000!important;grid-template-columns:1fr 1fr!important;gap:2px 8px!important}.nav-pcms:hover>.nav-sub,.nav-pcms:focus-within>.nav-sub{display:grid!important}.nav-pcms>.nav-sub a{display:block!important;font-size:12.5px!important;color:rgba(255,255,255,.72)!important;padding:7px 10px!important;border:0!important;white-space:nowrap!important}.nav-pcms>.nav-sub a:hover{color:#fff!important;background:rgba(215,29,67,.12)!important}</style>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד */#features > .section-inner > .reveal > .section-kicker,#unique-features > .section-inner > .reveal:nth-child(1) > .section-kicker,.big-feature > div:nth-child(1) > .reveal > .section-kicker,.plan-card.reveal-d2.reveal > .plan-btn[href$="index.html#contact"],.plan-card.reveal:nth-child(1) > .plan-btn[href$="index.html#contact"],.section:nth-child(10) > .section-inner > .reveal > .section-kicker,.section:nth-child(8) > .section-inner > .reveal > .section-kicker,.section:nth-child(9) > .section-inner > .reveal > .section-kicker,a[href$="automation.html"],div:nth-child(2) > .reveal > .section-kicker{color:#ff6680!important}.footer-copy,.footer-links > a[href$="accessibility.html"],a[href="#"]:nth-child(1),a[href="#"]:nth-child(2){color:rgba(255,255,255,.72)!important}</style>
 </head>
 <body>
 
@@ -1216,7 +1217,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 
 <!-- automation cross-link -->
 <section style="max-width:900px;margin:0 auto;padding:0 32px 32px;text-align:center">
-  <p style="font-size:14px;color:rgba(255,255,255,.45);line-height:1.8;">מחפשים לא רק ניהול מסכים, אלא אוטומציה שלמה של תהליכי העסק? <a href="/automation.html" style="color:#d71d43;text-decoration:none;">שירות האוטומציה מבוססת AI שלנו</a> מחבר CRM, וואטסאפ, דוחות ובוטים לתשתית עסקית אחת שרצה לבד.</p>
+  <p style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.8;">מחפשים לא רק ניהול מסכים, אלא אוטומציה שלמה של תהליכי העסק? <a href="/automation.html" style="color:#d71d43;text-decoration:none;">שירות האוטומציה מבוססת AI שלנו</a> מחבר CRM, וואטסאפ, דוחות ובוטים לתשתית עסקית אחת שרצה לבד.</p>
 </section>
 
 <!-- CTA -->
@@ -1229,7 +1230,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <a href="/#contact" class="btn-primary">נסה את Pixel CMS AI — חינם ←</a>
       <a href="index.html#contact" class="btn-outline">קבל הדגמה אישית</a>
     </div>
-    <p style="margin-top:20px;font-size:12px;color:rgba(255,255,255,.3);">או התקשרו: <a href="tel:055-973-2343" style="color:rgba(255,255,255,.4);">055-973-2343</a></p>
+    <p style="margin-top:20px;font-size:12px;color:rgba(255,255,255,0.6);">או התקשרו: <a href="tel:055-973-2343" style="color:rgba(255,255,255,0.6);">055-973-2343</a></p>
   </div>
 </section>
 

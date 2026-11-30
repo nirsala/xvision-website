@@ -19,7 +19,7 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#1A1A1A;--bg2:#222;--bg3:#2C2C2C;--line:rgba(255,255,255,.07);--white:#fff;--muted:rgba(255,255,255,.52);--red:#d71d43;--red2:#e8234f}
+:root{--bg:#1A1A1A;--bg2:#222;--bg3:#2C2C2C;--line:rgba(255,255,255,.07);--white:#fff;--muted:rgba(255,255,255,0.6);--red:#d71d43;--red2:#e8234f}
 html{scroll-behavior:smooth}
 body{font-family:'Heebo',sans-serif;background:var(--bg);color:var(--white);direction:rtl;line-height:1.7}
 a{color:inherit;text-decoration:none}
@@ -102,6 +102,7 @@ main table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
 @media(max-width:768px){.pcms-merge{margin:40px 16px;padding:24px 18px}}
 </style>
 <style id="pcms-nav-css">.nav-pcms{position:relative}.nav-pcms>.nav-sub{display:none!important;position:absolute!important;top:100%!important;right:0!important;margin:0!important;padding:10px!important;min-width:420px!important;background:rgba(26,26,26,.98)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:10px!important;box-shadow:0 12px 32px rgba(0,0,0,.45)!important;list-style:none!important;z-index:1000!important;grid-template-columns:1fr 1fr!important;gap:2px 8px!important}.nav-pcms:hover>.nav-sub,.nav-pcms:focus-within>.nav-sub{display:grid!important}.nav-pcms>.nav-sub a{display:block!important;font-size:12.5px!important;color:rgba(255,255,255,.72)!important;padding:7px 10px!important;border:0!important;white-space:nowrap!important}.nav-pcms>.nav-sub a:hover{color:#fff!important;background:rgba(215,29,67,.12)!important}</style>
+<style class="a11y-contrast">/* ניגודיות AA (הוראת ניר 29.11) — צבע טקסט בלבד */a[href$="tel:*9555"],p:nth-child(1) > a[href="/"]{color:#ff6680!important}</style>
 </head>
 <body>
 <nav role="navigation" aria-label="ניווט ראשי">
