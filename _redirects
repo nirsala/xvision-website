@@ -112,3 +112,7 @@
 
 # 22.11.2026 — automation.html moved to the AI site (Nir 21.11 via Ron, D-20261121-5, option A)
 /automation.html https://ai.xvision.co.il/services/business-automation 301
+
+# 1.12.2026 — 404 report (Maya 16.11/23.11/30.11). Nir 30.11 via Ron: "תחליט, העיקר שיבוצע" → Omer executes (D-20261130-R2)
+/%D7%9E%D7%A1%D7%9B%D7%99-LED-%D7%9C%D7%AA%D7%97%D7%A0%D7%95%D7%AA-%D7%93%D7%9C%D7%A7-%D7%A9%D7%99%D7%9C%D7%95%D7%98-%D7%A9%D7%A2%D7%95%D7%91%D7%93-%D7%91%D7%A9%D7%9E%D7%A9-%D7%95%D7%91%D7%92%D7%A9%D7%9D.html /blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html 301
+/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html /blog/מסכי-LED-לתחנות-דלק-שילוט-שעובד-בשמש-ובגשם.html 301
