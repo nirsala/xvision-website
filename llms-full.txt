@@ -117,6 +117,9 @@ Guides (moved from dds.xvision.co.il on 2026-11-22):
 - https://xvision.co.il/pixel-cms/סוגי-תוכן-לשילוט-דיגיטלי.html — סוגי תוכן לשילוט דיגיטלי: מה אפשר להציג
 - https://xvision.co.il/pixel-cms/עברית-במסך-שילוט-דיגיטלי.html — עברית במסך שילוט דיגיטלי: איך מציגים RTL נכון
 - https://xvision.co.il/pixel-cms/תזמון-תוכן-למסכים.html — תזמון תוכן למסכים: לוח שידורים שעובד לבד
+- https://xvision.co.il/pixel-cms/כמה-עולה-מערכת-שילוט-דיגיטלי.html — כמה עולה מערכת שילוט דיגיטלי לחודש (69/149 ₪ למסך + מע״מ)
+- https://xvision.co.il/pixel-cms/מה-קורה-למסך-כשהאינטרנט-נופל.html — מה קורה למסך שילוט דיגיטלי כשהאינטרנט נופל
+- https://xvision.co.il/שילוט-דיגיטלי-לחנויות-אופטיקה.html — שילוט דיגיטלי לחנויות אופטיקה
 
 ### English pages
 - https://xvision.co.il/en/ — company overview in English

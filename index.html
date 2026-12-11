@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555</title>
+<title>מסכי לד לעסקים | Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555</title>
 <meta name="description" content="מסכי לד ושילוט דיגיטלי לעסקים מ-₪3,000: חנויות, מסעדות, קניונים ומשרדים. התקנה ב-1–3 ימים, תמיכה 24/7 וניהול תוכן בענן. שירות בכל הארץ *9555"/>
 <meta name="keywords" content="מסכי לד, מסך לד לעסקים, מסך לד לפרסום, שילוט דיגיטלי, שלטי חוצות, שלטי חוצות דיגיטליים, מסכי פרסום, שלטים דיגיטליים, שלטי לד, שלטי לד לעסקים, שלט לעסק, שילוט לעסקים, מסכי לד לחנויות, מסכי לד גדולים, שלטים מוארים, שלט דיגיטלי"/>
 <!-- Open Graph -->
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://xvision.co.il/"/>
-<meta property="og:title" content="Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555"/>
+<meta property="og:title" content="מסכי לד לעסקים | Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555"/>
 <meta property="og:description" content="מסכי לד ושילוט דיגיטלי לעסקים מ-₪3,000: חנויות, מסעדות, קניונים ומשרדים. התקנה ב-1–3 ימים, תמיכה 24/7 וניהול תוכן בענן. שירות בכל הארץ *9555"/>
 <meta property="og:image" content="https://xvision.co.il/assets/images/portfolio-w2.jpg"/>
 <meta property="og:image:width" content="1200"/>
@@ -18,7 +18,7 @@
 <meta property="og:site_name" content="Pixel by Keshet"/>
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555"/>
+<meta name="twitter:title" content="מסכי לד לעסקים | Pixel by Keshet — מסכי LED ושילוט דיגיטלי מאז 2007 | *9555"/>
 <meta name="twitter:description" content="מסכי לד ושילוט דיגיטלי לעסקים מ-₪3,000: חנויות, מסעדות, קניונים ומשרדים. התקנה ב-1–3 ימים, תמיכה 24/7 וניהול תוכן בענן. שירות בכל הארץ *9555"/>
 <meta name="twitter:image" content="https://xvision.co.il/assets/images/portfolio-w2.jpg"/>
 <!-- Geo / Local SEO -->
@@ -809,47 +809,32 @@ nav ul a:hover,nav ul a.active{
 .review-date{font-size:12px;color:var(--muted)}
 #clients{background:var(--bg2);padding:56px 0}
 .clients-label{
-  font-size:10px;letter-spacing:4px;text-transform:uppercase;
-  color:var(--muted);margin-bottom:40px;text-align:center;
+  font-size:15px;font-weight:700;letter-spacing:.5px;
+  color:rgba(255,255,255,.85);margin-bottom:32px;text-align:center;
 }
-.clients-ticker-wrap{
-  overflow:hidden;
-  position:relative;
-  direction:ltr;
-  /* fade edges */
-  mask-image:linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-  -webkit-mask-image:linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-}
-.clients-ticker-wrap:hover .clients-ticker{animation-play-state:paused}
+.clients-ticker-wrap{position:relative;max-width:1100px;margin:0 auto;padding:0 24px}
 .clients-ticker{
-  display:flex;align-items:center;
-  gap:56px;
-  width:max-content;
-  animation:clients-scroll 36s linear infinite;
-  direction:ltr;
-}
-@keyframes clients-scroll{
-  from{transform:translateX(0)}
-  to{transform:translateX(-50%)}
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:24px 64px;
 }
 .client-logo{
-  flex-shrink:0;
   display:flex;align-items:center;justify-content:center;
-  height:60px;
-  padding:0 12px;
+  height:72px;min-width:160px;padding:12px 20px;
+  background:#fff;border-radius:12px;
+  box-shadow:0 2px 12px rgba(0,0,0,.25);
 }
 .client-logo img{
-  height:48px;width:auto;
-  max-width:160px;
-  object-fit:contain;
-  filter:grayscale(100%) brightness(1.8) opacity(0.4);
-  transition:filter .5s ease,transform .25s;
-  display:block;
+  height:44px;width:auto;max-width:170px;
+  object-fit:contain;display:block;
+  transition:transform .25s;
 }
-.client-logo.lit img,
-.client-logo:hover img{
-  filter:grayscale(0%) brightness(1) opacity(1);
-  transform:scale(1.06);
+.client-logo:hover img{transform:scale(1.06)}
+.client-logo{overflow:hidden}
+.client-logo img.crop-colmobil{height:120px;max-width:none;margin:-36px 0}
+.client-logo img.crop-minena{height:150px;max-width:none;margin:-53px 0}
+@media(max-width:600px){
+  .client-logo img.crop-colmobil{height:96px;margin:-29px 0}
+  .client-logo img.crop-minena{height:120px;margin:-43px 0}
 }
 
 /* ── CONTACT ── */
@@ -1081,6 +1066,7 @@ footer{
   .work-card:nth-child(5n+1){grid-column:span 1;aspect-ratio:16/9}
   .work-card:nth-child(7n+3){aspect-ratio:16/9}
   #clients{padding:40px 0}
+  .client-logo{height:60px;min-width:130px}
   .client-logo img{height:36px}
   .hero-h1{letter-spacing:-1px}
   .section-h2{letter-spacing:-1px}
@@ -1178,7 +1164,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       מסכי לד ושילוט דיגיטלי לעסקים · מאז 2007
     </div>
     <h1 class="hero-h1">
-      מסכי LED<br/>
+      מסכי לד לעסקים —<br/>
       <em>לכל עסק</em><br/>
       בישראל
     </h1>
@@ -1571,7 +1557,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 <div role="navigation" aria-label="נתיב ניווט" style="background:var(--bg2);border-bottom:1px solid var(--line);padding:10px 56px;font-size:13px;color:var(--muted)">
   <a href="/" style="color:var(--muted)" aria-label="דף הבית">בית</a>
   <span style="margin:0 8px;opacity:.4">›</span>
-  <a href="/מסכי-לד-לעסקים.html" style="color:var(--muted)">מסכי LED לעסקים</a>
+  <a href="/מסכי-לד-לעסקים.html" style="color:var(--muted)">מחירון מסכי לד לעסקים</a>
   <span style="margin:0 8px;opacity:.4">›</span>
   <span aria-current="page" style="color:rgba(255,255,255,.7)">שילוט דיגיטלי ומסכי פרסום</span>
 </div>
@@ -1581,13 +1567,8 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
   <div class="clients-label reveal">לקוחות שסומכים עלינו</div>
   <div class="clients-ticker-wrap">
     <div class="clients-ticker">
-      <!-- set 1 -->
-      <div class="client-logo"><picture><source srcset="assets/images/clients/c_colmobil.webp" type="image/webp"/><img src="assets/images/clients/c_colmobil.png"   alt="כלמוביל — לקוח Pixel by Keshet"            width="160" height="48" loading="lazy"/></picture></div>
-      <div class="client-logo"><img src="assets/images/clients/minena.png"     alt="מינענע — לקוח Pixel by Keshet"             width="160" height="48" loading="lazy"/></div>
-      <div class="client-logo"><picture><source srcset="assets/images/clients/c_mitsubishi.webp" type="image/webp"/><img src="assets/images/clients/c_mitsubishi.png" alt="מיצובישי — לקוח Pixel by Keshet"           width="160" height="48" loading="lazy"/></picture></div>
-      <!-- set 2 — seamless loop duplicate -->
-      <div class="client-logo"><picture><source srcset="assets/images/clients/c_colmobil.webp" type="image/webp"/><img src="assets/images/clients/c_colmobil.png"   alt="כלמוביל — לקוח Pixel by Keshet"            width="160" height="48" loading="lazy"/></picture></div>
-      <div class="client-logo"><img src="assets/images/clients/minena.png"     alt="מינענע — לקוח Pixel by Keshet"             width="160" height="48" loading="lazy"/></div>
+      <div class="client-logo"><picture><source srcset="assets/images/clients/c_colmobil.webp" type="image/webp"/><img class="crop-colmobil" src="assets/images/clients/c_colmobil.png" alt="כלמוביל — לקוח Pixel by Keshet" width="80" height="80" loading="lazy"/></picture></div>
+      <div class="client-logo"><img class="crop-minena" src="assets/images/clients/minena.png" alt="מיננה — לקוח Pixel by Keshet" width="200" height="200" loading="lazy"/></div>
       <div class="client-logo"><picture><source srcset="assets/images/clients/c_mitsubishi.webp" type="image/webp"/><img src="assets/images/clients/c_mitsubishi.png" alt="מיצובישי — לקוח Pixel by Keshet"           width="160" height="48" loading="lazy"/></picture></div>
     </div>
   </div>
@@ -1852,7 +1833,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <div class="footer-col">
         <h4>שירותים</h4>
         <ul>
-          <li><a href="/מסכי-לד-לעסקים.html">מסכי LED לעסקים</a></li>
+          <li><a href="/מסכי-לד-לעסקים.html">מחירון מסכי לד לעסקים</a></li>
           <li><a href="/שלטים-דיגיטליים.html">שלטי חוצות דיגיטליים</a></li>
           <li><a href="/מסכי-led-למסעדות.html">מסכי LED למסעדות</a></li>
           <li><a href="/pool.html">מסכי LED לבריכות</a></li>
@@ -2151,33 +2132,6 @@ document.getElementById('contact-form').addEventListener('submit', async functio
       setTimeout(loadYT, 2000);
     }
   }
-})();
-</script>
-<script>
-(function(){
-  var wrap = document.querySelector('.clients-ticker-wrap');
-  if(!wrap) return;
-  var logos = Array.prototype.slice.call(wrap.querySelectorAll('.client-logo'));
-  var raf;
-  function update(){
-    // batch all reads first, then writes — prevents forced reflow
-    var r = wrap.getBoundingClientRect();
-    var cx = r.left + r.width / 2;
-    var half = r.width * 0.18;
-    var rects = logos.map(function(logo){ return logo.getBoundingClientRect(); });
-    for(var i=0;i<logos.length;i++){
-      var lc = rects[i].left + rects[i].width / 2;
-      logos[i].classList.toggle('lit', Math.abs(lc - cx) < half);
-    }
-    raf = requestAnimationFrame(update);
-  }
-  raf = requestAnimationFrame(update);
-  // pause RAF when ticker is not visible
-  var obs = new IntersectionObserver(function(entries){
-    if(entries[0].isIntersecting){ raf = requestAnimationFrame(update); }
-    else { cancelAnimationFrame(raf); }
-  });
-  obs.observe(wrap);
 })();
 </script>
 
