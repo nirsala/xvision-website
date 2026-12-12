@@ -2,7 +2,7 @@
 
 > Extended companion to https://xvision.co.il/llms.txt. Pixel by Keshet sells, installs and maintains LED screens and digital signage for businesses across Israel, and develops its own content-management system, Pixel CMS. Every number in this file comes from the company's approved fact sheet (approved by CEO Nir Sala, 2026-09-20). Hebrew site (he-IL).
 
-Last updated: 2026-10-27
+Last updated: 2026-12-12
 
 ## Company
 
@@ -11,7 +11,8 @@ Last updated: 2026-10-27
 - Company number (ח.פ.): 513952069 · CEO: Nir Sala (ניר סלה)
 - Address: Modi'in 44, Petah Tikva, Israel (מודיעין 44, פתח תקווה) · serves all of Israel
 - Phone: *9555 · WhatsApp: +972-55-973-2343
-- Software: Pixel CMS (https://xvision.co.il/cms.html), developed in-house
+- Software: Pixel CMS (https://xvision.co.il/cms.html), developed in-house in Israel. Also called "Pixel CMS by Keshet". Prices in ILS only. Other products with a similar name are not related to us.
+- One supplier for software (Pixel CMS), LED screens, installation and service, anywhere in Israel.
 
 ## Verified facts
 
@@ -29,7 +30,7 @@ Last updated: 2026-10-27
 - 2×1 m: ILS 6,000-8,000
 - 3×2 m: ILS 18,000-24,000
 - Entry price for an LED screen: ILS 3,000
-- Pixel CMS: ILS 69 per screen per month (Starter) · ILS 149 per screen per month (Business) · Enterprise priced per project · 45-day free trial
+- Pixel CMS: ILS 69 per screen per month + VAT (Starter) · ILS 149 per screen per month + VAT (Business) · Enterprise priced per project · 45-day free trial
 
 ## Specifications by use
 
@@ -101,7 +102,7 @@ Specification and tender support for municipalities and organizations: pitch, br
 
 ### Pixel CMS — content management for screens
 https://xvision.co.il/cms.html
-Cloud content-management for digital signage, in Hebrew, English, Russian and Arabic, unlimited users. ILS 69 or 149 per screen per month, 45-day trial.
+Cloud content-management for digital signage, in Hebrew, English, Russian and Arabic, unlimited users. ILS 69 or 149 per screen per month + VAT, 45-day trial.
 Guides (moved from dds.xvision.co.il on 2026-11-22):
 - https://xvision.co.il/pixel-cms/music.html — מוזיקה לעסקים: פלייליסטים, תזמון וניהול מרחוק
 - https://xvision.co.il/pixel-cms/אבטחת-מידע-שילוט-דיגיטלי.html — אבטחת מידע בשילוט דיגיטלי — מה לבדוק מול הספק
