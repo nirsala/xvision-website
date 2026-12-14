@@ -1170,7 +1170,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
     </h1>
     <div class="hero-bottom">
       <p class="hero-desc">
-        מסכי לד לעסקים מ-₪3,000 מותקן (1×1 מ׳, P2.5) ועד 18,000-24,000 ₪ למסך 3×2 מ׳: לחנויות, מסעדות, מלונות, אולמות ושלטי חוצות. כל המחירים והמפרטים: <a href="/מסכי-לד-לעסקים.html" style="color:inherit;font-weight:700">מסכי לד לעסקים — מחירון ומדריך</a>.
+        <strong>בקצרה:</strong> מסכי לד לעסקים מ-₪3,000 מותקן (1×1 מ׳, P2.5) ועד 18,000-24,000 ₪ למסך 3×2 מ׳: לחנויות, מסעדות, מלונות, אולמות ושלטי חוצות. כל המחירים והמפרטים: <a href="/מסכי-לד-לעסקים.html" style="color:inherit;font-weight:700">מסכי לד לעסקים — מחירון ומדריך</a>.
         מעל 1,000 מסכים הותקנו מאז 2007, תמיכה 24/7 והתקנה תוך 1-3 ימי עסקים. ייעוץ והצעת מחיר: <a href="tel:*9555" style="color:inherit;font-weight:700">*9555</a>.
       </p>
       <div class="hero-btns">
@@ -2031,6 +2031,7 @@ document.getElementById('contact-form').addEventListener('submit', async functio
     return
   }
 
+  if (window.pkLead) window.pkLead('contact-form-home')
   const modal = document.getElementById('success-modal')
   modal.style.display = 'flex'
   form.reset()

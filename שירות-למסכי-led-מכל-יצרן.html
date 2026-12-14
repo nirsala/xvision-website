@@ -670,7 +670,7 @@ document.getElementById('care-form').addEventListener('submit', async function (
     errBox.style.display = 'block'
     return
   }
-  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_id: 'pixel-care' })
+  if (window.pkLead) window.pkLead('care-form')
   document.getElementById('care-ok').style.display = 'block'
   form.reset()
 })

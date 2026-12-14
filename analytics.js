@@ -38,6 +38,14 @@
     wait_for_update: 500
   });
 
+  // T166 (13.12.2026): אירועי טופס ו-CTA — הוחזרו אחרי שהמעקב הישן נשאר באתר dds.
+  // pkLead נקרא מה-handler של כל טופס לידים רק אחרי ש-/api/lead או formsubmit אישרו (ok).
+  var FORM_SEL = '#contact-form, #demo-form, #care-form, form[data-lead-form]';
+  window.pkLead = function (formId) {
+    var p = { form_id: formId || 'unknown', page_path: location.pathname };
+    try { gtag('event', 'form_submit', p); gtag('event', 'generate_lead', p); } catch (e) { /* לא חוסם את הטופס */ }
+  };
+
   var granted = false;
   function onGranted() {
     if (granted) return;
@@ -62,6 +70,32 @@
       if (!a) return;
       gtag('event', a.href.indexOf('wa.me') > -1 ? 'whatsapp_click' : 'phone_click', {
         link_url: a.href,
+        page_path: location.pathname
+      });
+    }, true);
+
+    // form_start — המיקוד הראשון בשדה של טופס לידים (פעם אחת לכל טופס בדף)
+    var started = {};
+    document.addEventListener('focusin', function (e) {
+      var f = e.target && e.target.closest ? e.target.closest(FORM_SEL) : null;
+      if (!f) return;
+      var id = f.id || 'lead-form';
+      if (started[id]) return;
+      started[id] = true;
+      gtag('event', 'form_start', { form_id: id, page_path: location.pathname });
+    }, true);
+
+    // cta_click — קישור או כפתור בתוך רכיב CTA (class שמכיל "cta"); וואטסאפ וטלפון נספרים למעלה
+    document.addEventListener('click', function (e) {
+      var el = e.target && e.target.closest ? e.target.closest('a, button') : null;
+      if (!el || el.closest('#pk-consent')) return;
+      if (el.tagName === 'A' && /wa\.me|^tel:/i.test(el.getAttribute('href') || '')) return;
+      if (el.type === 'submit' && el.closest(FORM_SEL)) return;
+      var box = el.closest('[class*="cta"]');
+      if (!box) return;
+      gtag('event', 'cta_click', {
+        cta_class: String(box.className).slice(0, 60),
+        link_url: el.href || '',
         page_path: location.pathname
       });
     }, true);

@@ -456,7 +456,7 @@ footer a{color:var(--red)}
     }
     form.reset()
     okBox.style.display = 'block'
-    if (typeof gtag === 'function') { try { gtag('event', 'generate_lead', { form: 'contact_page' }) } catch (e) {} }
+    if (window.pkLead) window.pkLead('contact-form-page')
   })
 })();
 </script>
