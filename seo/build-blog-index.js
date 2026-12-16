@@ -25,6 +25,26 @@ function isNoindex(html) {
   return /<meta[^>]+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
 }
 
+function redirectSources() {
+  const set = new Set();
+  let text = '';
+  try {
+    text = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8');
+  } catch {
+    return set;
+  }
+  for (const line of text.split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const parts = trimmed.split(/\s+/);
+    if (parts.length < 3 || !/^[0-9]{3}$/.test(parts[parts.length - 1])) continue;
+    let src = parts[0];
+    try { src = decodeURIComponent(src); } catch { /* נשאר כמו שכתוב */ }
+    if (src.startsWith('/blog/')) set.add(src.slice('/blog/'.length));
+  }
+  return set;
+}
+
 /** אותו שער איכות של build-sitemap.js — דף בלי h1 או כמעט בלי טקסט הוא פלט שבור. */
 function shouldInclude(html) {
   if (isNoindex(html)) return false;
@@ -105,8 +125,9 @@ const isAutoArticle = (f) => /^(led|cms)-article-/.test(f);
 const fmtDate = (d) => `${d.slice(8, 10)}.${d.slice(5, 7)}.${d.slice(0, 4)}`;
 
 function collect() {
+  const redirected = redirectSources();
   return fs.readdirSync(BLOG)
-    .filter((f) => f.endsWith('.html') && !EXCLUDE.has(f))
+    .filter((f) => f.endsWith('.html') && !EXCLUDE.has(f) && !redirected.has(f))
     .map((f) => {
       const abs = path.join(BLOG, f);
       const html = fs.readFileSync(abs, 'utf8');
