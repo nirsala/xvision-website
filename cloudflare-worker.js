@@ -28,7 +28,11 @@ export default {
       const indexUrl = new URL(url);
       indexUrl.pathname = pathname + "index.html";
       const res = await env.ASSETS.fetch(new Request(indexUrl, request));
-      if (res.status !== 404) return res;
+      // A _redirects rule "/index.html / 301" (or the same for any directory
+      // index) makes this subrequest a 301 back to the URL we are already
+      // serving. Returning that response is an infinite loop. html_handling
+      // is "none", so "/" is not an asset and always comes through here.
+      if (res.status !== 404 && !redirectsToSamePath(res, url)) return res;
     } else {
       // Extensionless path: /foo -> /foo/ if /foo/index.html exists
       const lastSegment = pathname.split("/").pop();
@@ -71,6 +75,21 @@ export default {
     return new Response("Not Found", { status: 404 });
   },
 };
+
+// True when a 3xx Location is the page we are already handling (loop).
+function redirectsToSamePath(res, pageUrl) {
+  if (res.status < 300 || res.status >= 400) return false;
+  const loc = res.headers.get("Location");
+  if (!loc) return false;
+  let target;
+  try {
+    target = new URL(loc, pageUrl);
+  } catch {
+    return false;
+  }
+  const norm = (p) => (p.length > 1 ? p.replace(/\/+$/, "") : p) || "/";
+  return target.origin === pageUrl.origin && norm(target.pathname) === norm(pageUrl.pathname);
+}
 
 function json(o, s) {
   return new Response(JSON.stringify(o), {
