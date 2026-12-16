@@ -36,17 +36,17 @@ Last updated: 2026-12-12
 
 - Meeting room / reception: pitch P2.5, brightness 800-1,500 nits
 - Shop window facing the street: brightness 2,000-4,000 nits
-- Outdoor: brightness 5,000-6,000 nits, IP65
+- Outdoor: brightness up to 8,000 nits, IP65
 - Building lobby: pitch P4-P5
 - Mall: pitch P2.5-P8
-- Transparent LED: 65%-85% transparency
+- Transparent LED: up to 95% transparency
 - Pixel CMS interface: Hebrew, English, Russian and Arabic; unlimited users per account
 
 ## Key pages
 
 ### מסכי לד לעסקים — LED screens for businesses
 https://xvision.co.il/מסכי-לד-לעסקים.html
-Overview of LED screens for businesses: indoor screens from ILS 3,000 installed (1×1 m, P2.5), shop-window screens at 2,000-4,000 nits, outdoor screens at 5,000-6,000 nits with IP65. Installation in 1-3 business days.
+Overview of LED screens for businesses: indoor screens from ILS 3,000 installed (1×1 m, P2.5), shop-window screens at 2,000-4,000 nits, outdoor screens at up to 8,000 nits with IP65. Installation in 1-3 business days.
 
 ### מחירי מסכי LED — LED screen prices
 https://xvision.co.il/מחירי-מסכי-led.html
@@ -54,11 +54,11 @@ Price guide by size: 1×1 m ILS 3,000-5,000, 2×1 m ILS 6,000-8,000, 3×2 m ILS 
 
 ### מסכי לד לפרסום — advertising LED screens
 https://xvision.co.il/מסכי-פרסום-לעסקים.html
-Screens for advertising in a shop window or on a facade. Window screens need 2,000-4,000 nits to stay readable in daylight; outdoor screens need 5,000-6,000 nits and IP65.
+Screens for advertising in a shop window or on a facade. Window screens need 2,000-4,000 nits to stay readable in daylight; outdoor screens need up to 8,000 nits and IP65.
 
 ### שלטי לד לעסקים — LED signs for businesses
 https://xvision.co.il/שלטים-דיגיטליים.html
-Digital and LED signs for storefronts and building facades, managed remotely through Pixel CMS. Outdoor signs: 5,000-6,000 nits, IP65.
+Digital and LED signs for storefronts and building facades, managed remotely through Pixel CMS. Outdoor signs: up to 8,000 nits, IP65.
 
 ### לוח מודעות דיגיטלי — digital notice board for residential buildings
 https://xvision.co.il/לוח-מודעות-דיגיטלי-לוועד-בית.html
