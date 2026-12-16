@@ -322,22 +322,28 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <td>קניון, אצטדיון, בנק</td>
     </tr>
     <tr>
-      <td>LED חיצוני — שלט חזית</td>
+      <td>LED פנימי — קיר וידאו</td>
       <td>4×2 מ'</td>
       <td>₪24,000–30,000</td>
-      <td>חזית עסק, קיוסק</td>
+      <td>אולם תצוגה, לובי גדול, אולם אירועים</td>
     </tr>
     <tr>
-      <td>LED חיצוני — שלט חוצות</td>
+      <td>LED פנימי — מסך ענק</td>
       <td>6×4 מ'</td>
       <td>₪72,000–84,000</td>
-      <td>כביש ראשי, מגרש חניה</td>
+      <td>קניון, אולם כנסים, אצטדיון מקורה</td>
+    </tr>
+    <tr>
+      <td>LED חיצוני — שלט חזית / חוצות</td>
+      <td>לפי מידה</td>
+      <td>הצעת מחיר מותאמת</td>
+      <td>חזית עסק, כביש ראשי — IP65 ו-5,000–6,000 ניט</td>
     </tr>
   </tbody>
 </table>
 
 <p>
-  המחירים כוללים מסך, הרכבה ותוכנת ניהול. <strong>לא כוללים:</strong> עבודות חשמל, בניית מבנה נושא, הגשת בקשת היתר (במקרה של שלטי חוצות).
+  כל המחירים בטבלה הם למסך פנימי בפיץ' P2.5. שלט חוץ דורש מארז IP65 ובהירות של 5,000–6,000 ניט, ולכן מתומחר בהצעה מותאמת לפי מידה ואתר ההתקנה. המחירים כוללים מסך, הרכבה ותוכנת ניהול. <strong>לא כוללים:</strong> עבודות חשמל, בניית מבנה נושא, הגשת בקשת היתר (במקרה של שלטי חוצות).
 </p>
 
 <div class="highlight-box">
@@ -406,9 +412,10 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
   var SIZES={
     in:[{v:3000,t:'1×1 מ\' (40–65 אינץ\') — קופה, בר, עמדת קבלה'},
         {v:6000,t:'2×1 מ\' — חנות, מסעדה, לובי'},
-        {v:18000,t:'3×2 מ\' — קניון, אולם, בנק'}],
-    out:[{v:24000,t:'4×2 מ\' — חזית עסק, כביש עירוני'},
-         {v:72000,t:'6×4 מ\' — כביש ראשי, מגרש חניה'}]
+        {v:18000,t:'3×2 מ\' — קניון, אולם, בנק'},
+        {v:24000,t:'4×2 מ\' — קיר וידאו, אולם תצוגה'},
+        {v:72000,t:'6×4 מ\' — מסך ענק, אולם כנסים'}],
+    out:[{v:0,t:'שלט חזית / חוצות — לפי מידה'}]
   };
   var place=document.getElementById('est-place'),
       size=document.getElementById('est-size'),
@@ -430,7 +437,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
         base=list[Math.min(+size.value||0,list.length-1)].v,
         n=+qty.value||1,
         total=base*n;
-    out.textContent='החל מ-₪'+total.toLocaleString('he-IL');
+    out.textContent=base?'החל מ-₪'+total.toLocaleString('he-IL'):'הצעת מחיר מותאמת';
     var parts=['כולל מסך, הרכבה ומערכת ניהול התוכן. <strong>לא כולל</strong> עבודות חשמל, מבנה נושא או היתר שילוט.'];
     if(place.value==='out')parts.push('שלט חוצות עשוי לחייב <strong>היתר מהרשות המקומית</strong> — אנחנו מלווים בתהליך.');
     if(n>1)parts.push('לפרויקטים מרובי מסכים יש <strong>תמחור מדורג</strong>, כך שהעלות למסך יורדת.');
