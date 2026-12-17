@@ -128,6 +128,29 @@ function isNoindex(html) {
   return /<meta[^>]+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
 }
 
+// כתובות שכבר מופנות ב-_redirects לא נכנסות למפה, גם אם הקובץ נשאר בדיסק.
+function redirectSources() {
+  const set = new Set();
+  let text = '';
+  try {
+    text = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8');
+  } catch {
+    return set;
+  }
+  for (const line of text.split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const parts = trimmed.split(/\s+/);
+    if (parts.length < 3 || !/^[0-9]{3}$/.test(parts[parts.length - 1])) continue;
+    let src = parts[0];
+    try { src = decodeURIComponent(src); } catch { /* נשאר כמו שכתוב */ }
+    if (!src.startsWith('/')) src = `/${src}`;
+    const rel = src.slice(1);
+    if (rel) set.add(rel);
+  }
+  return set;
+}
+
 /** דף נכנס למפה רק אם הוא קיים, אינדוקסבילי, ויש בו גוף תוכן אמיתי. */
 function shouldInclude(absPath) {
   const html = fs.readFileSync(absPath, 'utf8');
@@ -149,6 +172,7 @@ function shouldInclude(absPath) {
 function collect() {
   const urls = [];
   const seen = new Set();
+  const redirected = redirectSources();
 
   const add = (relPath, priority) => {
     const loc = relPath === 'index.html'
@@ -164,6 +188,7 @@ function collect() {
 
   for (const f of fs.readdirSync(ROOT).sort()) {
     if (!f.endsWith('.html') || EXCLUDE.has(f) || f === 'index.html') continue;
+    if (redirected.has(f)) continue;
     if (!shouldInclude(path.join(ROOT, f))) continue;
     add(f, PRIORITY[f] || DEFAULT_ROOT_PRIORITY);
   }
@@ -179,6 +204,7 @@ function collect() {
 
   for (const dir of pageDirs) {
     const indexPath = path.join(ROOT, dir, 'index.html');
+    if (redirected.has(`${dir}/`) || redirected.has(`${dir}/index.html`)) continue;
     if (fs.existsSync(indexPath) && shouldInclude(indexPath)) {
       const loc = `${BASE}/${dir}/`;
       if (!seen.has(loc)) {
@@ -198,6 +224,7 @@ function collect() {
       if (!f.endsWith('.html') || EXCLUDE.has(f)) continue;
       // index.html כבר נוסף ככתובת ספרייה; products.html הוא כפילות של השורש
       if (f === 'index.html' || f === 'products.html') continue;
+      if (redirected.has(`blog/${f}`)) continue;
       if (!shouldInclude(path.join(blogDir, f))) continue;
       add(`blog/${f}`, DEFAULT_BLOG_PRIORITY);
     }
@@ -208,6 +235,7 @@ function collect() {
   if (fs.existsSync(pcmsDir)) {
     for (const f of fs.readdirSync(pcmsDir).sort()) {
       if (!f.endsWith('.html') || EXCLUDE.has(f) || f === 'index.html') continue;
+      if (redirected.has(`pixel-cms/${f}`)) continue;
       if (!shouldInclude(path.join(pcmsDir, f))) continue;
       add(`pixel-cms/${f}`, '0.8');
     }
@@ -218,6 +246,7 @@ function collect() {
   if (fs.existsSync(enDir)) {
     for (const f of fs.readdirSync(enDir).sort()) {
       if (!f.endsWith('.html') || EXCLUDE.has(f) || f === 'index.html') continue;
+      if (redirected.has(`en/${f}`)) continue;
       if (!shouldInclude(path.join(enDir, f))) continue;
       add(`en/${f}`, '0.7');
     }

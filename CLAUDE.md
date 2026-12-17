@@ -144,6 +144,7 @@
 
 ## תזכורות רוחביות
 
+- No new blog articles until the duplicate-content cleanup PR is merged and owner lifts the freeze.
 - אל תריץ `seo/content-gen.js` או `seo/daily.js`.
 - `git pull --rebase` לפני עבודה; ב-commit רק נתיבים מפורשים — לעולם לא `git add -A`.
 - `automation.html` ודף `lobby-cms` — מתוחזקים ע"י משימות ייעודיות; עומר לא נוגע
