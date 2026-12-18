@@ -116,6 +116,7 @@ Guides (moved from dds.xvision.co.il on 2026-11-22):
 - https://xvision.co.il/pixel-cms/ניהול-מסכים-לרשתות-סניפים.html — ניהול מסכים לרשתות סניפים ממערכת אחת
 - https://xvision.co.il/pixel-cms/ניהול-מסכים-מרחוק.html — ניהול מסכים מרחוק: עדכון, קבוצות וסנכרון
 - https://xvision.co.il/pixel-cms/סוגי-תוכן-לשילוט-דיגיטלי.html — סוגי תוכן לשילוט דיגיטלי: מה אפשר להציג
+- https://xvision.co.il/pixel-cms/עיצוב-תוכן-לשילוט-דיגיטלי.html — עיצוב תוכן לשילוט דיגיטלי: מדריך מעשי
 - https://xvision.co.il/pixel-cms/עברית-במסך-שילוט-דיגיטלי.html — עברית במסך שילוט דיגיטלי: איך מציגים RTL נכון
 - https://xvision.co.il/pixel-cms/תזמון-תוכן-למסכים.html — תזמון תוכן למסכים: לוח שידורים שעובד לבד
 - https://xvision.co.il/pixel-cms/כמה-עולה-מערכת-שילוט-דיגיטלי.html — כמה עולה מערכת שילוט דיגיטלי לחודש (69/149 ₪ למסך + מע״מ)
