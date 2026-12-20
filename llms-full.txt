@@ -107,6 +107,7 @@ Guides (moved from dds.xvision.co.il on 2026-11-22):
 - https://xvision.co.il/pixel-cms/music.html — מוזיקה לעסקים: פלייליסטים, תזמון וניהול מרחוק
 - https://xvision.co.il/pixel-cms/אבטחת-מידע-שילוט-דיגיטלי.html — אבטחת מידע בשילוט דיגיטלי — מה לבדוק מול הספק
 - https://xvision.co.il/pixel-cms/איזה-נגן-צריך-למסך-שילוט-דיגיטלי.html — איזה נגן צריך למסך שילוט דיגיטלי? מדריך נגנים
+- https://xvision.co.il/pixel-cms/מערכת-ניהול-תוכן-לשילוט-דיגיטלי.html — מערכת ניהול תוכן לשילוט דיגיטלי: מה היא כוללת וכמה עולה
 - https://xvision.co.il/pixel-cms/איך-לבחור-מערכת-שילוט-דיגיטלי.html — איך לבחור מערכת שילוט דיגיטלי — מדריך לפני רכישה
 - https://xvision.co.il/pixel-cms/אינטגרציות-שילוט-דיגיטלי.html — אינטגרציות לשילוט דיגיטלי — Canva, Sheets, מזג אוויר
 - https://xvision.co.il/pixel-cms/החזר-השקעה-שילוט-דיגיטלי.html — החזר השקעה בשילוט דיגיטלי: איך מחשבים ROI
