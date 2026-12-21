@@ -1278,11 +1278,13 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 
 <!-- ── REEL ── -->
 <section id="reel">
-  <video class="reel-video" autoplay muted loop playsinline aria-label="סרטון תדמית Pixel by Keshet — מסכי LED לעסקים">
+  <video class="reel-video" muted loop playsinline preload="none" poster="assets/images/hero-bg.webp" aria-label="סרטון תדמית Pixel by Keshet — מסכי LED לעסקים">
     <source src="assets/videos/reel-1.mp4" type="video/mp4"/>
     <source src="assets/videos/reel-2.mp4" type="video/mp4"/>
   </video>
   <div class="reel-overlay"></div>
+  <script>(function(){var v=document.querySelector('#reel .reel-video');if(!v)return;var wide=window.matchMedia('(min-width:768px)').matches;if(!wide||!('IntersectionObserver' in window)){if(wide){v.play().catch(function(){});}return;}var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});io.disconnect();}},{rootMargin:'200px'});io.observe(v);})();</script>
+
   <div class="reel-content">
     <div class="reel-label">Pixel in action</div>
     <h2 class="reel-title">פרויקטים שמדברים<br/><em>בעד עצמם</em></h2>
