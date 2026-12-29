@@ -51,9 +51,13 @@
     }
   ]
 }</script>
+<!-- WebPage Schema -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://xvision.co.il/cms.html#webpage", "url": "https://xvision.co.il/cms.html", "name": "מערכת שילוט דיגיטלי — תוכנה, מסכים והתקנה | מ-69₪ לחודש", "inLanguage": "he-IL", "dateModified": "2026-12-29", "about": {"@id": "https://xvision.co.il/cms.html#software"}}
+</script>
 <!-- SoftwareApplication Schema -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pixel CMS","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","description":"מערכת ניהול תוכן (CMS) מבוססת AI למסכי LED ושילוט דיגיטלי — יצירת תוכן אוטומטית, תזמון חכם, אנליטיקס AI, ניהול מרחוק ועדכון תוכן בזמן אמת","featureList":["יצירת תוכן מבוססת AI","תזמון חכם עם AI","אנליטיקס מתקדם","ניהול מסכים מרחוק","תמיכה ב-RTL עברית","ניהול ריבוי מסכים"],"url":"https://xvision.co.il/cms.html","provider":{"@type":"LocalBusiness","name":"Pixel by Keshet","url":"https://xvision.co.il","telephone":"*9555","address":{"@type":"PostalAddress","streetAddress":"מודיעין 44","addressLocality":"פתח תקווה","addressCountry":"IL"},"@id":"https://xvision.co.il/#organization"},"offers":[{"@type":"Offer","name":"Starter","description":"מסכים ללא הגבלה — מתאים לעסקים קטנים","priceCurrency":"ILS","price":"69","priceSpecification":{"@type":"UnitPriceSpecification","price":"69","priceCurrency":"ILS","unitText":"לחודש למסך","valueAddedTaxIncluded":false},"validFrom":"2026-01-01","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Business","description":"מסכים ללא הגבלה — הפופולרי ביותר, מתאים לרשתות","priceCurrency":"ILS","price":"149","priceSpecification":{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"ILS","unitText":"לחודש למסך","valueAddedTaxIncluded":false},"validFrom":"2026-01-01","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Enterprise","description":"מסכים ללא הגבלה — לרשתות גדולות עם סניפים מרובים","priceCurrency":"ILS","validFrom":"2026-01-01","availability":"https://schema.org/InStock"}],"@id":"https://xvision.co.il/cms.html#software"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pixel CMS","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","description":"Pixel CMS: מערכת שילוט דיגיטלי בענן, בעברית מלאה. ניהול תוכן מהענן למסכי LED ולצגים: תזמון, קבוצות מסכים, הרשאות וניטור","featureList":["ניהול מסכים מרחוק","תזמון תוכן לפי שעה, יום ותאריך","קבוצות מסכים","הרשאות משתמשים","ניטור סטטוס המסכים","ממשק בעברית, אנגלית, רוסית וערבית","מקורות תוכן: Google Sheets, RSS, מזג אוויר, YouTube, Canva"],"url":"https://xvision.co.il/cms.html","provider":{"@type":"LocalBusiness","name":"Pixel by Keshet","url":"https://xvision.co.il","telephone":"*9555","address":{"@type":"PostalAddress","streetAddress":"מודיעין 44","addressLocality":"פתח תקווה","addressCountry":"IL"},"@id":"https://xvision.co.il/#organization"},"offers":[{"@type":"Offer","name":"Starter","description":"מסכים ללא הגבלה — מתאים לעסקים קטנים","priceCurrency":"ILS","price":"69","priceSpecification":{"@type":"UnitPriceSpecification","price":"69","priceCurrency":"ILS","unitText":"לחודש למסך","valueAddedTaxIncluded":false},"validFrom":"2026-01-01","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Business","description":"מסכים ללא הגבלה — הפופולרי ביותר, מתאים לרשתות","priceCurrency":"ILS","price":"149","priceSpecification":{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"ILS","unitText":"לחודש למסך","valueAddedTaxIncluded":false},"validFrom":"2026-01-01","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Enterprise","description":"מסכים ללא הגבלה — לרשתות גדולות עם סניפים מרובים","priceCurrency":"ILS","validFrom":"2026-01-01","availability":"https://schema.org/InStock"}],"@id":"https://xvision.co.il/cms.html#software"}
 </script>
 <!-- FAQ Schema -->
 <script type="application/ld+json">
@@ -94,7 +98,7 @@ nav ul a:hover,nav ul a.active{color:var(--white);background-size:60% 2px;animat
 
 /* HERO */
 #hero{
-  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
   position:relative;overflow:hidden;padding:120px 56px 80px;
   background:linear-gradient(135deg,#0d1117 0%,#111827 50%,#0a1628 100%);
 }
@@ -532,10 +536,11 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       ✦ מערכת ניהול מסכים מבוססת AI — בעברית מלאה
     </div>
     <h1 class="hero-h1 reveal" style="font-size:clamp(2rem,3.6vw,3.3rem)">
-      מערכת שילוט דיגיטלי<br/>
-      <em>לניהול תוכן במסכים</em>, מ-69₪ למסך
+      מערכת ניהול תוכן לשילוט דיגיטלי<br/>
+      <em>מסכים, התקנה וניהול מהנייד</em>
     </h1>
     <p class="hero-desc reveal">
+      Pixel CMS היא מערכת שילוט דיגיטלי בענן ובעברית מלאה. אפשר לקבל אותה כתוכנה בלבד, או יחד עם מסך, נגן, התקנה ושירות בכל הארץ.
       הבינה המלאכותית כותבת תוכן, מתזמנת קמפיינים, מנתחת ביצועים ומייעלת אוטומטית.
       אתה מחליט — ה-AI עושה את העבודה.
       <a href="/שילוט-דיגיטלי-מבוסס-ai.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">כך עובד שילוט דיגיטלי מבוסס AI בעברית</a>.
@@ -598,6 +603,15 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
     </div>
   </div>
 </div>
+
+<section class="pcms-merge" id="pixel-cms-content">
+<h2>מערכת ניהול תוכן לשילוט דיגיטלי — מה מקבלים</h2><p>מערכת ניהול תוכן לשילוט דיגיטלי היא התוכנה שיושבת בין מי שמכין את התוכן לבין המסכים שמציגים אותו. היא יודעת אילו מסכים קיימים, מה מוצג על כל אחד מהם, מתי התוכן מתחלף ומי רשאי לשנות מה. Pixel CMS היא מערכת כזו: היא פועלת מהענן, נפתחת בכל דפדפן, כתובה בעברית מלאה, ומנהלת היום מעל 500 מסכים פעילים.</p><h3>במה היא שונה ממערכת ניהול של אתר</h3><p>באתר, הגולש מגיע ומבקש דף. בשילוט דיגיטלי אף אחד לא מבקש: המערכת דוחפת תוכן למסך לפי לוח זמנים, גם כשאיש לא מסתכל וגם כשהאינטרנט בסניף נופל. לכן הדרישות שונות לגמרי — תזמון, סנכרון בין מסכים, ניגון מקומי בזמן ניתוק, וניטור של כל מסך בזמן אמת.</p><p>בפועל, מה שמפריד בין מערכת שנשארת בשימוש לבין מערכת שננטשת הוא לא רשימת התכונות, אלא מי בארגון מסוגל להפעיל אותה. אם כל שינוי דורש פנייה לאיש טכני, המסכים נתקעים על מבצע ישן. Pixel CMS בנויה כך שמנהל סניף יעדכן בעצמו, מהמחשב או מהנייד.</p><h3>היכולות שמחזיקות מערכת בשטח</h3><ul><li><strong>ספריית תוכן מרכזית</strong> — תמונות, וידאו ותבניות במקום אחד, במקום קבצים שמתגלגלים במיילים ובדיסק-און-קי.</li><li><strong>קבוצות מסכים</strong> — חלוקה לפי סניף, אזור או סוג תצוגה, כך שמשדרים לקבוצה שלמה בפעולה אחת.</li><li><strong>תזמון</strong> — תוכן שמתחלף לפי שעה, יום בשבוע, תאריך או עונה. פירוט ב<a href="/pixel-cms/תזמון-תוכן-למסכים.html">תזמון תוכן למסכים</a>.</li><li><strong>הרשאות</strong> — מנהל סניף עורך את המסכים שלו, וההנהלה שולטת בקמפיינים הרוחביים. מספר המשתמשים בחשבון אינו מוגבל.</li><li><strong>ניטור</strong> — סטטוס חי לכל מסך, ומסך שהתנתק מסומן בדשבורד.</li><li><strong>יצירת תוכן ב-AI</strong> — עיצוב ומסר מתוך טקסט חופשי בעברית, שאפשר לאשר, לערוך ולתזמן.</li></ul><h3>איך זה בנוי, ומה קורה כשהאינטרנט נופל</h3><p>יש שלושה רכיבים. הענן, שבו יושבים התוכן, לוח הזמנים וההרשאות. הנגן — מכשיר קטן או אפליקציה במסך חכם — שמוריד את התוכן מראש ומנגן אותו. והמסך עצמו: מסך LED, צג מסחרי או טלוויזיה. כיוון שהנגן מחזיק את התוכן מקומית, ניתוק אינטרנט לא מכבה את המסך: הנגן ממשיך בתוכן האחרון שקיבל, ומסנכרן את מה שהצטבר כשהחיבור חוזר. על בחירת הנגן — ב<a href="/pixel-cms/איזה-נגן-צריך-למסך-שילוט-דיגיטלי.html">איזה נגן צריך למסך שילוט דיגיטלי</a>.</p><h3>רשת סניפים ממערכת אחת</h3><p>כמה מסכים אפשר לעדכן ידנית; ברשת זה כבר לא עובד. מה שמחזיק רשת הוא קמפיין רוחבי שיוצא לכל הסניפים בפעולה אחת, תוכן מקומי שסניף מוסיף בלי לשבור את הקמפיין, ודוח שמראה מה שודר בפועל ואיפה. אצל לקוח אחד מנוהלים כך מעל 50 סניפים מאותו חשבון. המדריך המלא: <a href="/pixel-cms/ניהול-מסכים-לרשתות-סניפים.html">ניהול מסכים לרשתות סניפים</a>.</p><h3>מקורות תוכן ונגנים נתמכים</h3><p>תוכן שמתעדכן לבד חוסך את רוב העבודה השוטפת. אפשר למשוך למסך תוכן מ-Google Sheets, מ-RSS וחדשות, ממזג אוויר, מ-YouTube, מ-Canva ומרשתות חברתיות, ולחבר את המערכת לקופה (POS). פירוט ב<a href="/pixel-cms/אינטגרציות-שילוט-דיגיטלי.html">אינטגרציות לשילוט דיגיטלי</a>.</p><p>המערכת עובדת עם Android, Windows, Samsung Tizen, LG webOS, Chrome OS ו-BrightSign, עם Chromecast, Fire TV ו-Apple TV, ועם נגן חיצוני כמו אנדרואיד-בוקס או Raspberry Pi. גם קיוסק ומסך מגע נתמכים, ואת המערכת אפשר לנהל מאפליקציה לנייד. הממשק זמין בעברית, אנגלית, רוסית וערבית.</p><h3>כמה זה עולה</h3><ul><li><strong>סטארטר</strong> — 69 ₪ לחודש למסך + מע״מ.</li><li><strong>ביזנס</strong> — 149 ₪ לחודש למסך + מע״מ.</li><li><strong>ארגוני</strong> — מחיר מותאם לרשתות ולארגונים.</li></ul><p>בכל המסלולים יש 45 יום ניסיון. המנוי הוא על מערכת הניהול, והחומרה (מסך ונגן) אינה חלק ממנו. בכל רכישת מסך מ-Pixel by Keshet, הנגן ומסלול הסטארטר כלולים בשנה הראשונה, ומהשנה השנייה המנוי הוא 69 ₪ לחודש למסך + מע״מ. פירוט נוסף ב<a href="/מחירים.html">עמוד המחירים</a>.</p><h3 id="guides">מדריכי Pixel CMS</h3><ul><li><a href="/pixel-cms/מה-זה-שילוט-דיגיטלי.html">מה זה שילוט דיגיטלי</a></li><li><a href="/pixel-cms/איך-לבחור-מערכת-שילוט-דיגיטלי.html">איך לבחור מערכת</a></li><li><a href="/pixel-cms/ניהול-מסכים-מרחוק.html">ניהול מסכים מרחוק</a></li><li><a href="/pixel-cms/ניהול-מסכים-לרשתות-סניפים.html">ניהול מסכים לרשתות</a></li><li><a href="/pixel-cms/תזמון-תוכן-למסכים.html">תזמון תוכן למסכים</a></li><li><a href="/pixel-cms/סוגי-תוכן-לשילוט-דיגיטלי.html">סוגי תוכן למסכים</a></li><li><a href="/pixel-cms/אינטגרציות-שילוט-דיגיטלי.html">אינטגרציות</a></li><li><a href="/pixel-cms/איזה-נגן-צריך-למסך-שילוט-דיגיטלי.html">איזה נגן צריך</a></li><li><a href="/pixel-cms/עברית-במסך-שילוט-דיגיטלי.html">עברית ו-RTL במסך</a></li><li><a href="/pixel-cms/מערכת-הכוונה-דיגיטלית.html">מערכת הכוונה דיגיטלית</a></li><li><a href="/pixel-cms/music.html">מוזיקה לעסקים</a></li><li><a href="/pixel-cms/החזר-השקעה-שילוט-דיגיטלי.html">החזר השקעה</a></li><li><a href="/pixel-cms/אבטחת-מידע-שילוט-דיגיטלי.html">אבטחת מידע</a></li><li><a href="/pixel-cms/מילון-מונחים-שילוט-דיגיטלי.html">מילון מונחים</a></li></ul>
+<h3>שאלות על ניהול התוכן</h3>
+<details><summary>מה ההבדל בין מערכת ניהול תוכן לשילוט דיגיטלי למערכת ניהול של אתר?</summary><p>באתר הגולש מבקש דף ומקבל אותו. בשילוט דיגיטלי התוכן נדחף למסך לפי לוח זמנים בלי שאיש ביקש, ולכן המערכת צריכה לנהל תזמון, סנכרון בין מסכים, ניגון מקומי בזמן ניתוק וניטור של כל מסך.</p></details>
+<details><summary>האם Pixel CMS עובדת בענן או מותקנת בארגון?</summary><p>Pixel CMS פועלת מהענן ונפתחת בדפדפן, בלי שרת בארגון ובלי התקנה. בכל נקודת תצוגה יש נגן או אפליקציה במסך החכם, שמורידים את התוכן מראש ומנגנים אותו.</p></details>
+<details><summary>על אילו מסכים ונגנים Pixel CMS עובדת?</summary><p>על Android, Windows, Samsung Tizen, LG webOS, Chrome OS ו-BrightSign, על Chromecast, Fire TV ו-Apple TV, ועל נגן חיצוני כמו אנדרואיד-בוקס או Raspberry Pi. גם קיוסק ומסך מגע נתמכים.</p></details>
+<details><summary>מה קורה למסך כשהאינטרנט בסניף נופל?</summary><p>הנגן מחזיק את התוכן מקומית וממשיך לנגן את מה שקיבל. המסך מסומן כמנותק בדשבורד, וכשהחיבור חוזר העדכונים שהצטברו מסונכרנים אוטומטית.</p></details>
+</section>
 
 <!-- FEATURES -->
 <section class="section" id="features" style="background:var(--bg)">
@@ -681,7 +695,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 <section class="section" id="unique-features" style="background:var(--bg2)">
   <div class="section-inner">
     <div class="reveal">
-      <div class="section-kicker">מה שאף מערכת אחרת לא נותנת</div>
+      <div class="section-kicker">יכולות נוספות</div>
       <h2 class="section-h2">יכולות שיעשו לך<br/><em>את היום</em></h2>
       <p class="section-desc">מעבר לניהול המסכים — Pixel CMS עמוסה בכלים שחוסכים זמן אמיתי, מייצרים אנגייג'מנט, ועושים את העבודה לבד.</p>
     </div>
@@ -755,7 +769,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">🧩 חידות ותוכן להעשרה שבועית</span>
       <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">🦺 הוראות בטיחות ורגולציה</span>
       <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">👥 משתמשים ומסכים ללא הגבלה</span>
-      <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">💾 אחסון ענן ללא הגבלת נפח</span>
+      <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">💾 אחסון תוכן בענן</span>
       <span style="padding:6px 14px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:rgba(255,255,255,.6);">📱 ניהול מלא מהסמארטפון</span>
     </div>
   </div>
@@ -768,8 +782,8 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <div>
         <div class="reveal">
           <div class="section-kicker">עדכון בזמן אמת</div>
-          <h2 class="section-h2">שנה את התוכן<br/><em>ב-30 שניות</em></h2>
-          <p class="section-desc" style="margin-bottom:0">מחיר השתנה? מוצר נגמר? רוצה להריץ מבצע פלאש? עדכן את כל המסכים בפחות מדקה — ללא טכנאי, ללא חיבור פיזי.</p>
+          <h2 class="section-h2">שנה את התוכן<br/><em>בלי טכנאי</em></h2>
+          <p class="section-desc" style="margin-bottom:0">מחיר השתנה? מוצר נגמר? רוצה להריץ מבצע פלאש? עדכן את כל המסכים מהדפדפן או מהנייד, ללא חיבור פיזי למסך.</p>
         </div>
         <ul class="big-feature-points">
           <li class="bfp-item reveal">
@@ -795,8 +809,8 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
         <div class="big-feature-badge">
           <div class="bfb-icon"><svg viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
           <div>
-            <div class="bfb-num">30 שניות</div>
-            <div class="bfb-label">זמן עדכון ממוצע</div>
+            <div class="bfb-num">מרחוק</div>
+            <div class="bfb-label">עדכון מכל דפדפן</div>
           </div>
         </div>
       </div>
@@ -868,7 +882,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
             <div style="font-size:1.15rem;font-weight:800;">יצירת תוכן אוטומטית</div>
           </div>
         </div>
-        <p style="font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:20px;">תאר בטקסט חופשי מה אתה רוצה להציג — "מבצע שישי שחור על נעלי ריצה" — וה-AI מייצר מיד עיצוב מלא עם כותרת, תמונה, צבעים ואנימציות. תוכן מקצועי תוך 30 שניות.</p>
+        <p style="font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:20px;">תאר בטקסט חופשי מה אתה רוצה להציג — "מבצע שישי שחור על נעלי ריצה" — וה-AI מייצר מיד עיצוב מלא עם כותרת, תמונה, צבעים ואנימציות. את התוצאה אפשר לאשר, לערוך ולתזמן.</p>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
           <li style="display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.75);">
             <span style="color:var(--blue);font-weight:900;">✓</span> כותב טקסטים שיווקיים בעברית
@@ -1109,7 +1123,7 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
       <div class="section-kicker" style="justify-content:center;">תוכניות</div>
       <h2 class="section-h2">כמה עולה מערכת שילוט דיגיטלי?<br/><em>מחיר שקוף בשקלים</em></h2>
       <p style="max-width:640px;margin:0 auto 12px;line-height:1.8;"><strong>בקצרה:</strong> מערכת שילוט דיגיטלי Pixel CMS עולה 69 ₪ לחודש למסך במסלול סטארטר ו-149 ₪ במסלול ביזנס, לא כולל מע"מ, עם 45 ימי ניסיון. ברכישת מסך, השנה הראשונה במסלול סטארטר כלולה.</p>
-      <p style="color:var(--muted);max-width:480px;margin:0 auto;font-size:.95rem;line-height:1.7;">כל תוכנית כוללת תמיכה טכנית, עדכונים שוטפים ואחסון ענן ללא הגבלה.</p>
+      <p style="color:var(--muted);max-width:480px;margin:0 auto;font-size:.95rem;line-height:1.7;">כל תוכנית כוללת תמיכה טכנית, עדכונים שוטפים ואחסון ענן.</p>
     </div>
     <div class="plans-grid">
       <!-- Starter -->
@@ -1237,14 +1251,6 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
 
 <!-- FOOTER -->
 
-<section class="pcms-merge" id="pixel-cms-content">
-<h2>מערכת ניהול תוכן לשילוט דיגיטלי — מה מקבלים</h2><p>מערכת ניהול תוכן לשילוט דיגיטלי היא התוכנה שיושבת בין מי שמכין את התוכן לבין המסכים שמציגים אותו. היא יודעת אילו מסכים קיימים, מה מוצג על כל אחד מהם, מתי התוכן מתחלף ומי רשאי לשנות מה. Pixel CMS היא מערכת כזו: היא פועלת מהענן, נפתחת בכל דפדפן, כתובה בעברית מלאה, ומנהלת היום מעל 500 מסכים פעילים.</p><h3>במה היא שונה ממערכת ניהול של אתר</h3><p>באתר, הגולש מגיע ומבקש דף. בשילוט דיגיטלי אף אחד לא מבקש: המערכת דוחפת תוכן למסך לפי לוח זמנים, גם כשאיש לא מסתכל וגם כשהאינטרנט בסניף נופל. לכן הדרישות שונות לגמרי — תזמון, סנכרון בין מסכים, ניגון מקומי בזמן ניתוק, וניטור של כל מסך בזמן אמת.</p><p>בפועל, מה שמפריד בין מערכת שנשארת בשימוש לבין מערכת שננטשת הוא לא רשימת התכונות, אלא מי בארגון מסוגל להפעיל אותה. אם כל שינוי דורש פנייה לאיש טכני, המסכים נתקעים על מבצע ישן. Pixel CMS בנויה כך שמנהל סניף יעדכן בעצמו, מהמחשב או מהנייד.</p><h3>היכולות שמחזיקות מערכת בשטח</h3><ul><li><strong>ספריית תוכן מרכזית</strong> — תמונות, וידאו ותבניות במקום אחד, במקום קבצים שמתגלגלים במיילים ובדיסק-און-קי.</li><li><strong>קבוצות מסכים</strong> — חלוקה לפי סניף, אזור או סוג תצוגה, כך שמשדרים לקבוצה שלמה בפעולה אחת.</li><li><strong>תזמון</strong> — תוכן שמתחלף לפי שעה, יום בשבוע, תאריך או עונה. פירוט ב<a href="/pixel-cms/תזמון-תוכן-למסכים.html">תזמון תוכן למסכים</a>.</li><li><strong>הרשאות</strong> — מנהל סניף עורך את המסכים שלו, וההנהלה שולטת בקמפיינים הרוחביים. מספר המשתמשים בחשבון אינו מוגבל.</li><li><strong>ניטור</strong> — סטטוס חי לכל מסך, ומסך שהתנתק מסומן בדשבורד.</li><li><strong>יצירת תוכן ב-AI</strong> — עיצוב ומסר מתוך טקסט חופשי בעברית, שאפשר לאשר, לערוך ולתזמן.</li></ul><h3>איך זה בנוי, ומה קורה כשהאינטרנט נופל</h3><p>יש שלושה רכיבים. הענן, שבו יושבים התוכן, לוח הזמנים וההרשאות. הנגן — מכשיר קטן או אפליקציה במסך חכם — שמוריד את התוכן מראש ומנגן אותו. והמסך עצמו: מסך LED, צג מסחרי או טלוויזיה. כיוון שהנגן מחזיק את התוכן מקומית, ניתוק אינטרנט לא מכבה את המסך: הנגן ממשיך בתוכן האחרון שקיבל, ומסנכרן את מה שהצטבר כשהחיבור חוזר. על בחירת הנגן — ב<a href="/pixel-cms/איזה-נגן-צריך-למסך-שילוט-דיגיטלי.html">איזה נגן צריך למסך שילוט דיגיטלי</a>.</p><h3>רשת סניפים ממערכת אחת</h3><p>כמה מסכים אפשר לעדכן ידנית; ברשת זה כבר לא עובד. מה שמחזיק רשת הוא קמפיין רוחבי שיוצא לכל הסניפים בפעולה אחת, תוכן מקומי שסניף מוסיף בלי לשבור את הקמפיין, ודוח שמראה מה שודר בפועל ואיפה. אצל לקוח אחד מנוהלים כך מעל 50 סניפים מאותו חשבון. המדריך המלא: <a href="/pixel-cms/ניהול-מסכים-לרשתות-סניפים.html">ניהול מסכים לרשתות סניפים</a>.</p><h3>מקורות תוכן ונגנים נתמכים</h3><p>תוכן שמתעדכן לבד חוסך את רוב העבודה השוטפת. אפשר למשוך למסך תוכן מ-Google Sheets, מ-RSS וחדשות, ממזג אוויר, מ-YouTube, מ-Canva ומרשתות חברתיות, ולחבר את המערכת לקופה (POS). פירוט ב<a href="/pixel-cms/אינטגרציות-שילוט-דיגיטלי.html">אינטגרציות לשילוט דיגיטלי</a>.</p><p>המערכת עובדת עם Android, Windows, Samsung Tizen, LG webOS, Chrome OS ו-BrightSign, עם Chromecast, Fire TV ו-Apple TV, ועם נגן חיצוני כמו אנדרואיד-בוקס או Raspberry Pi. גם קיוסק ומסך מגע נתמכים, ואת המערכת אפשר לנהל מאפליקציה לנייד. הממשק זמין בעברית, אנגלית, רוסית וערבית.</p><h3>כמה זה עולה</h3><ul><li><strong>סטארטר</strong> — 69 ₪ לחודש למסך + מע״מ.</li><li><strong>ביזנס</strong> — 149 ₪ לחודש למסך + מע״מ.</li><li><strong>ארגוני</strong> — מחיר מותאם לרשתות ולארגונים.</li></ul><p>בכל המסלולים יש 45 יום ניסיון. המנוי הוא על מערכת הניהול, והחומרה (מסך ונגן) אינה חלק ממנו. בכל רכישת מסך מ-Pixel by Keshet, הנגן ומסלול הסטארטר כלולים בשנה הראשונה, ומהשנה השנייה המנוי הוא 69 ₪ לחודש למסך + מע״מ. פירוט נוסף ב<a href="/מחירים.html">עמוד המחירים</a>.</p><h3 id="guides">מדריכי Pixel CMS</h3><ul><li><a href="/pixel-cms/מה-זה-שילוט-דיגיטלי.html">מה זה שילוט דיגיטלי</a></li><li><a href="/pixel-cms/איך-לבחור-מערכת-שילוט-דיגיטלי.html">איך לבחור מערכת</a></li><li><a href="/pixel-cms/ניהול-מסכים-מרחוק.html">ניהול מסכים מרחוק</a></li><li><a href="/pixel-cms/ניהול-מסכים-לרשתות-סניפים.html">ניהול מסכים לרשתות</a></li><li><a href="/pixel-cms/תזמון-תוכן-למסכים.html">תזמון תוכן למסכים</a></li><li><a href="/pixel-cms/סוגי-תוכן-לשילוט-דיגיטלי.html">סוגי תוכן למסכים</a></li><li><a href="/pixel-cms/אינטגרציות-שילוט-דיגיטלי.html">אינטגרציות</a></li><li><a href="/pixel-cms/איזה-נגן-צריך-למסך-שילוט-דיגיטלי.html">איזה נגן צריך</a></li><li><a href="/pixel-cms/עברית-במסך-שילוט-דיגיטלי.html">עברית ו-RTL במסך</a></li><li><a href="/pixel-cms/מערכת-הכוונה-דיגיטלית.html">מערכת הכוונה דיגיטלית</a></li><li><a href="/pixel-cms/music.html">מוזיקה לעסקים</a></li><li><a href="/pixel-cms/החזר-השקעה-שילוט-דיגיטלי.html">החזר השקעה</a></li><li><a href="/pixel-cms/אבטחת-מידע-שילוט-דיגיטלי.html">אבטחת מידע</a></li><li><a href="/pixel-cms/מילון-מונחים-שילוט-דיגיטלי.html">מילון מונחים</a></li></ul>
-<h3>שאלות על ניהול התוכן</h3>
-<details><summary>מה ההבדל בין מערכת ניהול תוכן לשילוט דיגיטלי למערכת ניהול של אתר?</summary><p>באתר הגולש מבקש דף ומקבל אותו. בשילוט דיגיטלי התוכן נדחף למסך לפי לוח זמנים בלי שאיש ביקש, ולכן המערכת צריכה לנהל תזמון, סנכרון בין מסכים, ניגון מקומי בזמן ניתוק וניטור של כל מסך.</p></details>
-<details><summary>האם Pixel CMS עובדת בענן או מותקנת בארגון?</summary><p>Pixel CMS פועלת מהענן ונפתחת בדפדפן, בלי שרת בארגון ובלי התקנה. בכל נקודת תצוגה יש נגן או אפליקציה במסך החכם, שמורידים את התוכן מראש ומנגנים אותו.</p></details>
-<details><summary>על אילו מסכים ונגנים Pixel CMS עובדת?</summary><p>על Android, Windows, Samsung Tizen, LG webOS, Chrome OS ו-BrightSign, על Chromecast, Fire TV ו-Apple TV, ועל נגן חיצוני כמו אנדרואיד-בוקס או Raspberry Pi. גם קיוסק ומסך מגע נתמכים.</p></details>
-<details><summary>מה קורה למסך כשהאינטרנט בסניף נופל?</summary><p>הנגן מחזיק את התוכן מקומית וממשיך לנגן את מה שקיבל. המסך מסומן כמנותק בדשבורד, וכשהחיבור חוזר העדכונים שהצטברו מסונכרנים אוטומטית.</p></details>
-</section>
 <section class="faq-section" aria-labelledby="faq-heading" itemscope itemtype="https://schema.org/FAQPage">
   <h2 id="faq-heading">שאלות נפוצות</h2>
   <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
