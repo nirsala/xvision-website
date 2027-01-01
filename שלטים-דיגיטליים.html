@@ -154,7 +154,8 @@
       }
     },
     {"@type": "Question", "name": "מה אפשר לקבל בשלט לד לעסק בתקציב של 10,000 ₪?", "acceptedAnswer": {"@type": "Answer", "text": "בתקציב של עד 10,000 ₪ נכנס שלט פנימי בגודל 2×1 מ' (6,000–8,000 ₪ מותקן), או שני שלטים של 1×1 מ' (3,000–5,000 ₪ כל אחד): אחד מעל הקופה ב-800–1,500 ניט ואחד בוויטרינה ב-2,000–4,000 ניט. הנגן ומסלול הסטארטר של Pixel CMS כלולים בשנה הראשונה, ואפשר לפרוס את הסכום עד 36 תשלומים."}},
-    {"@type": "Question", "name": "למה שלט לד לחוץ יקר יותר משלט פנימי באותו גודל?", "acceptedAnswer": {"@type": "Answer", "text": "שלט חוץ צריך בהירות של עד 8,000 ניט כדי להיראות בשמש ישירה, ודירוג IP65 כדי לעמוד בגשם ובאבק, בעוד ששלט פנימי עובד ב-800–1,500 ניט. בנוסף, שלט שפונה לרחוב מחייב היתר מהרשות המקומית ומבנה נושא. לכן שלט חוץ של 4×2 מ' עולה 24,000–30,000 ₪ מותקן, ושלט ויטרינה מאחורי זכוכית הוא פתרון ביניים ב-2,000–4,000 ניט."}}
+    {"@type": "Question", "name": "למה שלט לד לחוץ יקר יותר משלט פנימי באותו גודל?", "acceptedAnswer": {"@type": "Answer", "text": "שלט חוץ צריך בהירות של עד 8,000 ניט כדי להיראות בשמש ישירה, ודירוג IP65 כדי לעמוד בגשם ובאבק, בעוד ששלט פנימי עובד ב-800–1,500 ניט. בנוסף, שלט שפונה לרחוב מחייב היתר מהרשות המקומית ומבנה נושא. לכן שלט חוץ של 4×2 מ' עולה 24,000–30,000 ₪ מותקן, ושלט ויטרינה מאחורי זכוכית הוא פתרון ביניים ב-2,000–4,000 ניט."}},
+    {"@type": "Question", "name": "כמה עולים שלטים אלקטרוניים לעסק?", "acceptedAnswer": {"@type": "Answer", "text": "שלטים אלקטרוניים הם אותו שלט לד בשם הוותיק. שלט פנימי מותקן עולה 3,000–5,000 ₪ ל-1×1 מ׳, 6,000–8,000 ₪ ל-2×1 מ׳ ו-18,000–24,000 ₪ ל-3×2 מ׳. שלט חוץ של 4×2 מ׳ עולה 24,000–30,000 ₪. אפשר לפרוס את התשלום עד 36 תשלומים."}}
   ]
 }
 </script>
@@ -238,6 +239,11 @@ tr:hover td{background:rgba(255,255,255,.02)}
 /* HIGHLIGHT */
 .highlight{background:rgba(215,29,67,.07);border-right:4px solid var(--red);border-radius:0 10px 10px 0;padding:18px 20px;margin:24px 0}
 .highlight p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem}
+.project-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 8px}
+.project-photos figure{margin:0;background:#111;border:1px solid var(--line);border-radius:12px;padding:10px}
+.project-photos img{display:block;width:100%;height:auto;object-fit:contain;background:#000}
+.project-photos figcaption{font-size:.85rem;color:var(--muted);margin-top:8px;line-height:1.5}
+@media(max-width:768px){.project-photos{grid-template-columns:1fr}}
 /* CTA */
 .cta-section{background:linear-gradient(135deg,rgba(215,29,67,.12),rgba(215,29,67,.04));border:1px solid rgba(215,29,67,.25);border-radius:16px;padding:48px;text-align:center;margin:60px 0 0}
 .cta-section h2{font-size:1.7rem;font-weight:900;margin-bottom:12px;border:none;padding:0}
@@ -566,6 +572,27 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
   <p>רשת בתי קפה עם כמה סניפים החליטה לעבור מתפריטי לוח גיר לתפריטים דיגיטליים. בכל סניף הותקנו מסכי LCD מסחריים מעל הקופה, וכל המסכים חוברו למערכת ניהול תוכן אחת. מרגע שהמערכת עלתה, שינוי מחיר או הוספת מנה עונתית נעשים פעם אחת במשרד ומתעדכנים בכל הסניפים בו-זמנית — בלי הדפסה, בלי שליח ובלי תלות בצוות הסניף. ההוצאה החודשית על הדפסות תפריט ירדה לאפס, וזה גם הסעיף היחיד בתחשיב שאפשר לאמת מהחשבוניות.</p>
   <p>מאז 2007 התקנו מעל 1,000 מסכים במעל 500 פרויקטים בכל הארץ, והגדול שבהם בשטח 150 מ"ר באור יהודה. בכל שלט שנרכש, הנגן ומסלול הסטארטר של <a href="/cms.html">Pixel CMS</a> כלולים בשנה הראשונה, ומהשנה השנייה הם עולים 69 ₪ לחודש למסך + מע"מ. מי שמחפש <a href="/products.html">מסכי תצוגה לעסקים</a> לתוך החנות או המשרד ימצא שם מחירון לפי גודל, ודוגמה מקומית לבחירת פיץ' לפי סוג העסק יש במדריך <a href="/blog/led-article-22-2026-05-13.html">שלטי לד לעסקים ברמת גן</a>.</p>
 
+  <h2>שלטים אלקטרוניים מהשטח</h2>
+  <p>שלט אלקטרוני נראה אחרת בחנות, במסעדה, בלובי ובחזית. אלה תמונות מהתקנות שלנו, מוצגות במלואן בלי חיתוך. עוד פרויקטים יש בדף <a href="/עבודות.html">עבודות</a>.</p>
+  <div class="project-photos">
+    <figure>
+      <img src="/assets/images/projects/fashion-store-screen-tree.jpg" width="1254" height="707" alt="שלט לד בחנות אופנה, עם כמה מסכים על עמוד תצוגה" loading="lazy">
+      <figcaption>שלט בחנות: המבצע מתחלף בלי הדפסה, והלקוח רואה אותו ליד המוצר.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/images/projects/japanika-pixel-restaurant-interior.jpg" width="1600" height="1200" alt="מסך תפריט דיגיטלי במסעדה, מעל אזור הישיבה" loading="lazy">
+      <figcaption>שלט במסעדה: תפריט ומנות שמתעדכנים מרחוק כשהמחיר משתנה.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/images/projects/curved-led-wall-lobby.jpg" width="1003" height="1600" alt="קיר לד קעור בלובי משרדים" loading="lazy">
+      <figcaption>שלט בלובי: מסך קעור שמציג מידע ומיתוג בכניסה.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/images/projects/hit-holon-outdoor-column-screen.jpg" width="900" height="1600" alt="שלט לד חיצוני על עמוד, בחזית מבנה" loading="lazy">
+      <figcaption>שלט חוץ על עמוד: נקרא מהרחוב, בבהירות של עד 8,000 ניט ובדירוג IP65.</figcaption>
+    </figure>
+  </div>
+
   <div class="cta-section">
     <h2>מוכנים לשדרג לשלט דיגיטלי?</h2>
     <p>קבלו ייעוץ חינם והצעת מחיר — ללא התחייבות. אספקה והתקנה 1–3 ימי עסקים</p>
@@ -696,6 +723,12 @@ nav[role="navigation"] .nav-right{display:flex!important;align-items:center!impo
     <summary itemprop="name">למה שלט לד לחוץ יקר יותר משלט פנימי באותו גודל?</summary>
     <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
       <p itemprop="text">שלט חוץ צריך בהירות של עד 8,000 ניט כדי להיראות בשמש ישירה, ודירוג IP65 כדי לעמוד בגשם ובאבק, בעוד ששלט פנימי עובד ב-800–1,500 ניט. בנוסף, שלט שפונה לרחוב מחייב היתר מהרשות המקומית ומבנה נושא. לכן שלט חוץ של 4×2 מ' עולה 24,000–30,000 ₪ מותקן, ושלט ויטרינה מאחורי זכוכית הוא פתרון ביניים ב-2,000–4,000 ניט.</p>
+    </div>
+  </details>
+  <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <summary itemprop="name">כמה עולים שלטים אלקטרוניים לעסק?</summary>
+    <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+      <p itemprop="text">שלטים אלקטרוניים הם אותו שלט לד בשם הוותיק. שלט פנימי מותקן עולה 3,000–5,000 ₪ ל-1×1 מ׳, 6,000–8,000 ₪ ל-2×1 מ׳ ו-18,000–24,000 ₪ ל-3×2 מ׳. שלט חוץ של 4×2 מ׳ עולה 24,000–30,000 ₪. אפשר לפרוס את התשלום עד 36 תשלומים.</p>
     </div>
   </details>
 </section>
