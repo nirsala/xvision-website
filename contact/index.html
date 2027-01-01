@@ -375,7 +375,7 @@ footer a{color:var(--red)}
 <script>
 // D-20261118-2: the /contact/ form had action="#" and no handler — submissions were lost.
 // Same flow as the home form (T093): 1) /api/lead stores the lead on our Worker (Resend mail);
-// 2) formsubmit is the backup mail path. Success only if at least one path confirmed.
+// the formsubmit.co backup was removed 1.1.2027 (domain deleted, NXDOMAIN). Success only if /api/lead confirmed.
 (function(){
   var form = document.getElementById('contact-form')
   if (!form) return
@@ -426,18 +426,6 @@ footer a{color:var(--red)}
         mailed = !!(j && j.mailed === true)
       }
     } catch (err) { stored = false }
-    if (!mailed) {
-      try {
-        var ctrl2 = new AbortController()
-        var t2 = setTimeout(function(){ ctrl2.abort() }, stored ? 6000 : 15000)
-        var res2 = await fetch('https://formsubmit.co/ajax/nirsala@gmail.com', { method: 'POST', headers: { 'Accept': 'application/json' }, body: data, signal: ctrl2.signal })
-        clearTimeout(t2)
-        if (res2.ok) {
-          var json = await res2.json().catch(function(){ return null })
-          mailed = !json || json.success === undefined || json.success === true || json.success === 'true'
-        }
-      } catch (err) { mailed = false }
-    }
     btn.textContent = label
     btn.disabled = false
     if (!(stored || mailed)) {

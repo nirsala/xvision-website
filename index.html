@@ -2007,8 +2007,9 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   if (!data.get('מקור_הפנייה')) data.append('מקור_הפנייה', leadSource())
   data.set('הסכמה_לדיוור', data.get('הסכמה_לדיוור') ? 'כן' : 'לא')
 
-  // T093: 1) /api/lead stores the lead on our Worker first; 2) formsubmit sends the mail copy
-  // (and is the fallback if /api/lead fails). Success is shown only if at least one path confirmed.
+  // T093: /api/lead stores the lead on our Worker and mails it (Resend). The formsubmit.co fallback
+  // was removed 1.1.2027: the domain was deleted (NXDOMAIN) and could be re-registered by anyone.
+  // Success is shown only if /api/lead confirmed; otherwise #form-error offers WhatsApp/phone.
   let ok = false
   let stored = false
   let mailed = false
@@ -2024,25 +2025,6 @@ document.getElementById('contact-form').addEventListener('submit', async functio
     }
   } catch (err) {
     stored = false
-  }
-  if (!mailed) {
-    try {
-      const ctrl2 = new AbortController()
-      const t2 = setTimeout(function () { ctrl2.abort() }, stored ? 6000 : 15000)
-      const res2 = await fetch('https://formsubmit.co/ajax/nirsala@gmail.com', {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: data,
-        signal: ctrl2.signal
-      })
-      clearTimeout(t2)
-      if (res2.ok) {
-        const json = await res2.json().catch(function () { return null })
-        mailed = !json || json.success === undefined || json.success === true || json.success === 'true'
-      }
-    } catch (err) {
-      mailed = false
-    }
   }
   ok = stored || mailed
 
